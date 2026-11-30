@@ -1,6 +1,6 @@
-# Coach — J--85 avant Gérardmer XL
+# Coach — J--86 avant Gérardmer XL
 
-*dimanche 29 novembre 2026* · course le samedi 5 septembre 2026
+*lundi 30 novembre 2026* · course le samedi 5 septembre 2026
 
 ---
 
@@ -61,22 +61,22 @@ Tours, signal fin et trace : `seances/2026-11-29_virtual_ride_25233679892.md`
 | Durée | 8.6 h | 7.4 h | 8 h |
 | Profond | 72 min | 78 min | 16-33 % |
 | REM | 93 min (18 %) | 75 min | 21-31 % |
-| Score | 90 | 79.7 | |
-| VFC | 101 ms | 87 ms | base 82-122 |
+| Score | 90 | 79.5 | |
+| VFC | 101 ms | 86 ms | base 82-122 |
 | FC repos | - | - | |
 | Readiness | 76 | 48 | |
 | Récupération restante | 15 h | | |
 
 **Ce que ton historique démontre**
 
-Sur 89 séances appariées à la nuit précédente, en séparant au readiness médian de 57 :
+Sur 88 séances appariées à la nuit précédente, en séparant au readiness médian de 57 :
 
 | | Après bonne nuit | Après mauvaise nuit | Écart |
 |---|---|---|---|
-| Découplage moyen | **3.5 %** | **-0.3 %** | -3.8 pt |
+| Découplage moyen | **3.5 %** | **-0.3 %** | -3.7 pt |
 | Sommeil | 7.5 h | 6.9 h | |
 | REM | 89.4 min | 78.5 min | |
-| VFC | 105.4 ms | 92.8 ms | |
+| VFC | 105.3 ms | 92.8 ms | |
 
 **Conclusion : pas d'effet net mesurable pour l'instant.** Tu encaisses bien les nuits moyennes.
 
@@ -95,15 +95,15 @@ Bloc en cours depuis le 2026-06-22 (lendemain de Deauville).
 | Natation continue de 1 900 m | ✅ | 3000 m | 3000 m |
 | Trois semaines à 3 natations ou plus | ⬜ | 0 sem. sur 6 | 1 sem. au total |
 
-**Charge** : CTL **53.2** (-3.8 sur 7 j) · ATL 38.7 · TSB +14.5
+**Charge** : CTL **51.9** (-4.3 sur 7 j) · ATL 33.2 · TSB +18.8
 
-Trajectoire : 53 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
+Trajectoire : 52 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
 
 ---
 
 ## 5. Demain
 
-**2026-11-30** — repos ou séance libre très facile.
+**2026-12-01** — repos ou séance libre très facile.
 
 ✅ **Aucun signal négatif.** Séance comme prévu.
 
