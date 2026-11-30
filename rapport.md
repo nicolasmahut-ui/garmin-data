@@ -59,12 +59,12 @@ Tours, signal fin et trace : `seances/2026-11-29_virtual_ride_25233679892.md`
 | | Valeur | Moyenne 28 j | Cible |
 |---|---|---|---|
 | Durée | 8.6 h | 7.4 h | 8 h |
-| Profond | 72 min | 78 min | 16-33 % |
+| Profond | 72 min | 77 min | 16-33 % |
 | REM | 93 min (18 %) | 75 min | 21-31 % |
-| Score | 90 | 79.5 | |
-| VFC | 101 ms | 86 ms | base 82-122 |
+| Score | 90 | 79.6 | |
+| VFC | 101 ms | 87 ms | base 82-122 |
 | FC repos | - | - | |
-| Readiness | 76 | 48 | |
+| Readiness | 76 | 49 | |
 | Récupération restante | 15 h | | |
 
 **Ce que ton historique démontre**
