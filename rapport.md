@@ -6,7 +6,7 @@
 
 ## 1. Ta séance
 
-### 2026-11-30 · running · 41 min
+### 2026-12-01 · lap_swimming · 42 min
 
 *Séance hors plan.*
 
@@ -14,25 +14,16 @@
 
 | | Séance | Réf. 10 dernières |
 |---|---|---|
-| Distance | **6.7 km** | 7.7 km |
-| Dénivelé | **58 m** | 74 m |
-| FC moyenne | **130** | 136 |
-| FC max | **142** | 151 |
-| Puissance norm. | **422 W** | 429 W |
-| Cadence | **146** | 147 |
-| TSS | **29** | 39 |
-| Découplage | **6.8 %** | 5.4 % |
-| Dérive cardiaque | **10.0 bpm** | 11.5 bpm |
-| Meilleur 1 km | 5:50 | 5:21 |
-| Allure | **6:07/km** | 5:39/km |
-| Negative split | **oui** (0.6 %) | 8/10 fois |
-| Météo | 0 °C · 100 % hum. | |
+| Distance | **2.0 km** | 1.8 km |
+| FC moyenne | **129** | 127 |
+| FC max | **149** | 155 |
+| TSS | **56** | 44 |
+| Dérive cardiaque | **12.6 bpm** | 17.1 bpm |
+| Allure | **2:04/100 m** | 2:15/100 m |
 
-Zones FC : **Z1** 2 % · **Z2** 70 % · **Z3** 28 %
+Zones FC : **Z1** 16 % · **Z2** 43 % · **Z3** 41 %
 
-**Lecture** — Découplage 6.8 % — acceptable, léger effritement sur la seconde moitié. Negative split réussi : c'est ce qui a manqué à Fréjus.
-
-Tours, signal fin et trace : `seances/2026-11-30_running_25242174538.md`
+Tours, signal fin et trace : `seances/2026-12-01_lap_swimming_25259859570.md`
 
 ---
 
@@ -55,18 +46,18 @@ Tours, signal fin et trace : `seances/2026-11-30_running_25242174538.md`
 
 ## 3. Ton sommeil et cette séance
 
-**La nuit qui a précédé** (2026-11-30)
+**La nuit qui a précédé** (2026-12-01)
 
 | | Valeur | Moyenne 28 j | Cible |
 |---|---|---|---|
-| Durée | 7.3 h | 7.4 h | 8 h |
-| Profond | 72 min | 78 min | 16-33 % |
-| REM | 64 min (15 %) | 74 min | 21-31 % |
-| Score | 84 | 79.4 | |
-| VFC | 121 ms | 87 ms | base 82-122 |
+| Durée | 8.1 h | 7.4 h | 8 h |
+| Profond | 54 min | 77 min | 16-33 % |
+| REM | 81 min (17 %) | 74 min | 21-31 % |
+| Score | 82 | 79.5 | |
+| VFC | 106 ms | 88 ms | base 82-121 |
 | FC repos | - | - | |
-| Readiness | 64 | 48 | |
-| Récupération restante | 24 h | | |
+| Readiness | 69 | 49 | |
+| Récupération restante | 15 h | | |
 
 **Ce que ton historique démontre**
 
@@ -96,9 +87,9 @@ Bloc en cours depuis le 2026-06-22 (lendemain de Deauville).
 | Natation continue de 1 900 m | ✅ | 3000 m | 3000 m |
 | Trois semaines à 3 natations ou plus | ⬜ | 0 sem. sur 6 | 1 sem. au total |
 
-**Charge** : CTL **51.4** (-5.7 sur 7 j) · ATL 32.0 · TSB +19.3
+**Charge** : CTL **52.7** (-4.4 sur 7 j) · ATL 40.0 · TSB +12.7
 
-Trajectoire : 51 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
+Trajectoire : 53 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
 
 ---
 
