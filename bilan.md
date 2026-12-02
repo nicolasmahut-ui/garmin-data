@@ -153,13 +153,13 @@ Repères : FCmax 184 · FCrepos 43 · seuil 166 · FTP 200 W · CSS 1:55/100 m
 | 2026-11-29 | - | 101 | 8.6 h | 90 | 76 | - | - |
 | 2026-11-30 | - | 121 | 7.3 h | 84 | 75 | 90.4 kg | 51.0 |
 | 2026-12-01 | - | 106 | 8.1 h | 82 | 71 | - | - |
-| 2026-12-02 | - | 74 | 7.2 h | 82 | 74 | - | - |
+| 2026-12-02 | - | 74 | 7.2 h | 82 | 75 | - | - |
 
 ### Tendances 7 j vs 28 j
 
 - VFC : 100.3 vs 87.9 (+12.4)
 - Sommeil : 8.0 vs 7.5 (+0.6)
-- Readiness : 71.7 vs 50.2 (+21.5)
+- Readiness : 71.9 vs 50.2 (+21.6)
 - Poids : 90.4 kg (+2.4 kg depuis le 2025-07-24)
 
 ## Récupération (14 derniers jours)
@@ -179,7 +179,7 @@ Repères : FCmax 184 · FCrepos 43 · seuil 166 · FTP 200 W · CSS 1:55/100 m
 | 2026-11-29 | 76 | 15 h | 100 % | 90 | - |
 | 2026-11-30 | 75 | 10 h | 100 % | 84 | - |
 | 2026-12-01 | 71 | 12 h | 100 % | 82 | - |
-| 2026-12-02 | 74 | 13 h | 99 % | 82 | - |
+| 2026-12-02 | 75 | 11 h | 99 % | 82 | - |
 
 ## Structure du sommeil (30 derniers jours)
 
@@ -298,4 +298,4 @@ Un fichier par séance, avec tours, signal fin et métriques dérivées.
 - `activites-recent.csv` et `wellness-recent.csv` — 60 jours, allégés
 - `profil.md` — matériel, zones, FTP, records personnels
 
-`wellness.csv` contient 401 colonnes distinctes.
+`wellness.csv` contient 400 colonnes distinctes.
