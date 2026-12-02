@@ -1,6 +1,6 @@
-# Coach — J--87 avant Gérardmer XL
+# Coach — J--88 avant Gérardmer XL
 
-*mardi 1 décembre 2026* · course le samedi 5 septembre 2026
+*mercredi 2 décembre 2026* · course le samedi 5 septembre 2026
 
 ---
 
@@ -56,10 +56,10 @@ Tours, signal fin et trace : `seances/2026-12-01_tennis_v2_25261236932.md`
 
 | | Valeur | Moyenne 28 j | Cible |
 |---|---|---|---|
-| Durée | 8.1 h | 7.4 h | 8 h |
-| Profond | 54 min | 77 min | 16-33 % |
-| REM | 81 min (17 %) | 74 min | 21-31 % |
-| Score | 82 | 79.5 | |
+| Durée | 8.1 h | 7.5 h | 8 h |
+| Profond | 54 min | 78 min | 16-33 % |
+| REM | 81 min (17 %) | 75 min | 21-31 % |
+| Score | 82 | 80.0 | |
 | VFC | 106 ms | 88 ms | base 82-121 |
 | FC repos | - | - | |
 | Readiness | 71 | 49 | |
@@ -67,14 +67,14 @@ Tours, signal fin et trace : `seances/2026-12-01_tennis_v2_25261236932.md`
 
 **Ce que ton historique démontre**
 
-Sur 89 séances appariées à la nuit précédente, en séparant au readiness médian de 57 :
+Sur 88 séances appariées à la nuit précédente, en séparant au readiness médian de 57 :
 
 | | Après bonne nuit | Après mauvaise nuit | Écart |
 |---|---|---|---|
-| Découplage moyen | **3.2 %** | **-0.3 %** | -3.5 pt |
+| Découplage moyen | **3.1 %** | **-0.3 %** | -3.4 pt |
 | Sommeil | 7.5 h | 6.9 h | |
 | REM | 88.4 min | 78.5 min | |
-| VFC | 105.6 ms | 92.8 ms | |
+| VFC | 105.4 ms | 92.8 ms | |
 
 **Conclusion : pas d'effet net mesurable pour l'instant.** Tu encaisses bien les nuits moyennes.
 
@@ -93,15 +93,15 @@ Bloc en cours depuis le 2026-06-22 (lendemain de Deauville).
 | Natation continue de 1 900 m | ✅ | 3000 m | 3000 m |
 | Trois semaines à 3 natations ou plus | ⬜ | 0 sem. sur 6 | 1 sem. au total |
 
-**Charge** : CTL **53.5** (-3.6 sur 7 j) · ATL 44.9 · TSB +8.6
+**Charge** : CTL **52.2** (-3.5 sur 7 j) · ATL 38.5 · TSB +13.8
 
-Trajectoire : 54 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
+Trajectoire : 52 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
 
 ---
 
 ## 5. Demain
 
-**2026-12-02** — repos ou séance libre très facile.
+**2026-12-03** — repos ou séance libre très facile.
 
 ✅ **Aucun signal négatif.** Séance comme prévu.
 
