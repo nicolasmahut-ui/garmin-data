@@ -57,13 +57,13 @@ Tours, signal fin et trace : `seances/2026-12-02_indoor_cycling_25270364831.md`
 
 | | Valeur | Moyenne 28 j | Cible |
 |---|---|---|---|
-| Durée | 7.2 h | 7.5 h | 8 h |
-| Profond | 47 min | 77 min | 16-33 % |
-| REM | 116 min (27 %) | 77 min | 21-31 % |
-| Score | 82 | 80.1 | |
-| VFC | 74 ms | 88 ms | base 81-121 |
+| Durée | 7.2 h | 7.6 h | 8 h |
+| Profond | 47 min | 76 min | 16-33 % |
+| REM | 116 min (27 %) | 78 min | 21-31 % |
+| Score | 82 | 80.4 | |
+| VFC | 74 ms | 89 ms | base 81-121 |
 | FC repos | - | - | |
-| Readiness | 75 | 50 | |
+| Readiness | 75 | 51 | |
 | Récupération restante | 11 h | | |
 
 **Ce que ton historique démontre**
