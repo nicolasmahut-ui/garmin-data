@@ -223,9 +223,9 @@ Détail nuit par nuit — hypnogramme, FC, VFC 5 min, respiration, SpO2, recharg
 - hill_endurance : 32
 - endurance_score : 6559
 - predi_5k_s : 1432
-- predi_10k_s : 3072
-- predi_semi_s : 6990
-- predi_marathon_s : 15662
+- predi_10k_s : 3073
+- predi_semi_s : 6993
+- predi_marathon_s : 15669
 
 ## 15 dernières séances
 
