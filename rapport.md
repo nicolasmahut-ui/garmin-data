@@ -1,6 +1,6 @@
-# Coach — J--91 avant Gérardmer XL
+# Coach — J--92 avant Gérardmer XL
 
-*samedi 5 décembre 2026* · course le samedi 5 septembre 2026
+*dimanche 6 décembre 2026* · course le samedi 5 septembre 2026
 
 ---
 
@@ -59,11 +59,11 @@ Tours, signal fin et trace : `seances/2026-12-05_running_25299817345.md`
 
 | | Valeur | Moyenne 28 j | Cible |
 |---|---|---|---|
-| Durée | 9.2 h | 7.5 h | 8 h |
+| Durée | 9.2 h | 7.6 h | 8 h |
 | Profond | 89 min | 76 min | 16-33 % |
 | REM | 139 min (25 %) | 78 min | 21-31 % |
-| Score | 91 | 80.5 | |
-| VFC | 83 ms | 88 ms | base 81-119 |
+| Score | 91 | 80.6 | |
+| VFC | 83 ms | 89 ms | base 81-119 |
 | FC repos | - | - | |
 | Readiness | 85 | 53 | |
 | Récupération restante | 17 h | | |
@@ -96,15 +96,15 @@ Bloc en cours depuis le 2026-06-22 (lendemain de Deauville).
 | Natation continue de 1 900 m | ✅ | 3000 m | 3000 m |
 | Trois semaines à 3 natations ou plus | ⬜ | 0 sem. sur 6 | 1 sem. au total |
 
-**Charge** : CTL **51.5** (-2.2 sur 7 j) · ATL 37.5 · TSB +14.0
+**Charge** : CTL **50.2** (-3.0 sur 7 j) · ATL 32.2 · TSB +18.1
 
-Trajectoire : 52 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
+Trajectoire : 50 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
 
 ---
 
 ## 5. Demain
 
-**2026-12-06** — repos ou séance libre très facile.
+**2026-12-07** — repos ou séance libre très facile.
 
 ✅ **Aucun signal négatif.** Séance comme prévu.
 
