@@ -6,7 +6,7 @@
 
 ## 1. Ta séance
 
-### 2026-12-06 · indoor_cycling · 31 min
+### 2026-12-08 · lap_swimming · 36 min
 
 *Séance hors plan.*
 
@@ -14,23 +14,16 @@
 
 | | Séance | Réf. 10 dernières |
 |---|---|---|
-| Distance | **16.0 km** | 29.4 km |
-| FC moyenne | **124** | 117 |
-| FC max | **135** | 139 |
-| Puissance norm. | **173 W** | 185 W |
-| Cadence | **82** | 75 |
-| TSS | **38** | 61 |
-| Découplage | **3.6 %** | 12.1 % |
-| Dérive cardiaque | **5.5 bpm** | 9.5 bpm |
-| Meilleur 20 min | **173 W** | 191 W |
-| Allure | **1:54/km** | 2:13/km |
-| Negative split | **oui** (0.8 %) | 4/10 fois |
+| Distance | **1.5 km** | 1.9 km |
+| FC moyenne | **118** | 128 |
+| FC max | **142** | 155 |
+| TSS | **30** | 47 |
+| Dérive cardiaque | **16.8 bpm** | 17.1 bpm |
+| Allure | **2:25/100 m** | 2:12/100 m |
 
-Zones FC : **Z2** 95 % · **Z3** 5 %
+Zones FC : **Z1** 34 % · **Z2** 56 % · **Z3** 11 %
 
-**Lecture** — Découplage 3.6 % — allure parfaitement tenue, c'est exactement le comportement de course. Negative split réussi : c'est ce qui a manqué à Fréjus.
-
-Tours, signal fin et trace : `seances/2026-12-06_indoor_cycling_25313723432.md`
+Tours, signal fin et trace : `seances/2026-12-08_lap_swimming_25334375711.md`
 
 ---
 
@@ -38,7 +31,7 @@ Tours, signal fin et trace : `seances/2026-12-06_indoor_cycling_25313723432.md`
 
 | Segment | Projeté | Cible | Écart | Base |
 |---|---|---|---|---|
-| Natation 1,9 km | **0 h 42** | 0 h 41 | +1 min | 2:13/100 m |
+| Natation 1,9 km | **0 h 42** | 0 h 41 | +1 min | 2:12/100 m |
 | T1 | **0 h 05** | 0 h 05 | +0 min |  |
 | Vélo 90 km / 1 200 m | **3 h 39** | 4 h 10 | -31 min | modèle sur 15 sorties |
 | T2 | **0 h 04** | 0 h 04 | +0 min |  |
@@ -53,18 +46,18 @@ Tours, signal fin et trace : `seances/2026-12-06_indoor_cycling_25313723432.md`
 
 ## 3. Ton sommeil et cette séance
 
-**La nuit qui a précédé** (2026-12-06)
+**La nuit qui a précédé** (2026-12-08)
 
 | | Valeur | Moyenne 28 j | Cible |
 |---|---|---|---|
-| Durée | 7.9 h | 7.6 h | 8 h |
-| Profond | 70 min | 73 min | 16-33 % |
-| REM | 45 min (10 %) | 79 min | 21-31 % |
-| Score | 75 | 81.5 | |
-| VFC | 81 ms | 89 ms | base 81-119 |
+| Durée | 8.3 h | 7.6 h | 8 h |
+| Profond | 58 min | 73 min | 16-33 % |
+| REM | 89 min (18 %) | 79 min | 21-31 % |
+| Score | 89 | 81.5 | |
+| VFC | 92 ms | 89 ms | base 82-120 |
 | FC repos | - | - | |
-| Readiness | 78 | 58 | |
-| Récupération restante | 9 h | | |
+| Readiness | 81 | 58 | |
+| Récupération restante | 11 h | | |
 
 **Ce que ton historique démontre**
 
@@ -94,9 +87,9 @@ Bloc en cours depuis le 2026-06-22 (lendemain de Deauville).
 | Natation continue de 1 900 m | ✅ | 3000 m | 3000 m |
 | Trois semaines à 3 natations ou plus | ⬜ | 0 sem. sur 6 | 1 sem. au total |
 
-**Charge** : CTL **50.4** (-3.1 sur 7 j) · ATL 35.2 · TSB +15.2
+**Charge** : CTL **51.1** (-2.4 sur 7 j) · ATL 39.5 · TSB +11.6
 
-Trajectoire : 50 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
+Trajectoire : 51 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
 
 ---
 
