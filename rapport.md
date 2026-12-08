@@ -1,6 +1,6 @@
-# Coach — J--93 avant Gérardmer XL
+# Coach — J--94 avant Gérardmer XL
 
-*lundi 7 décembre 2026* · course le samedi 5 septembre 2026
+*mardi 8 décembre 2026* · course le samedi 5 septembre 2026
 
 ---
 
@@ -57,25 +57,25 @@ Tours, signal fin et trace : `seances/2026-12-06_indoor_cycling_25313723432.md`
 
 | | Valeur | Moyenne 28 j | Cible |
 |---|---|---|---|
-| Durée | 7.9 h | 7.7 h | 8 h |
+| Durée | 7.9 h | 7.6 h | 8 h |
 | Profond | 70 min | 74 min | 16-33 % |
-| REM | 45 min (10 %) | 80 min | 21-31 % |
-| Score | 75 | 81.6 | |
+| REM | 45 min (10 %) | 79 min | 21-31 % |
+| Score | 75 | 81.2 | |
 | VFC | 81 ms | 89 ms | base 81-119 |
 | FC repos | - | - | |
-| Readiness | 78 | 56 | |
+| Readiness | 78 | 57 | |
 | Récupération restante | 9 h | | |
 
 **Ce que ton historique démontre**
 
-Sur 90 séances appariées à la nuit précédente, en séparant au readiness médian de 57 :
+Sur 89 séances appariées à la nuit précédente, en séparant au readiness médian de 57 :
 
 | | Après bonne nuit | Après mauvaise nuit | Écart |
 |---|---|---|---|
-| Découplage moyen | **3.2 %** | **-0.5 %** | -3.7 pt |
-| Sommeil | 7.5 h | 6.9 h | |
+| Découplage moyen | **3.1 %** | **-0.5 %** | -3.6 pt |
+| Sommeil | 7.6 h | 6.9 h | |
 | REM | 88.2 min | 78.5 min | |
-| VFC | 103.2 ms | 92.2 ms | |
+| VFC | 103.1 ms | 92.2 ms | |
 
 **Conclusion : pas d'effet net mesurable pour l'instant.** Tu encaisses bien les nuits moyennes.
 
@@ -94,15 +94,15 @@ Bloc en cours depuis le 2026-06-22 (lendemain de Deauville).
 | Natation continue de 1 900 m | ✅ | 3000 m | 3000 m |
 | Trois semaines à 3 natations ou plus | ⬜ | 0 sem. sur 6 | 1 sem. au total |
 
-**Charge** : CTL **51.6** (-1.0 sur 7 j) · ATL 41.1 · TSB +10.6
+**Charge** : CTL **50.4** (-3.1 sur 7 j) · ATL 35.2 · TSB +15.2
 
-Trajectoire : 52 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
+Trajectoire : 50 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
 
 ---
 
 ## 5. Demain
 
-**2026-12-08** — repos ou séance libre très facile.
+**2026-12-09** — repos ou séance libre très facile.
 
 ✅ **Aucun signal négatif.** Séance comme prévu.
 
