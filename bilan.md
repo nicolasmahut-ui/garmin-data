@@ -1,12 +1,122 @@
 # Bilan Garmin — 09/12/2026
 
-0 séances du - au -
+286 séances du 2025-07-24 au 2026-12-08
 Repères : FCmax 184 · FCrepos 43 · seuil 166 · FTP 200 W · CSS 1:55/100 m
+
+## Charge
+
+- **CTL 50.9** (forme de fond, -3.5 sur 7 j)
+- ATL 39.4 (fatigue) · TSB +11.6 (fraîcheur)
+
+| Semaine | TSS | CTL | TSB |
+|---|---|---|---|
+| 2026-S25 | 151 | 25.4 | -7.6 |
+| 2026-S26 | 118 | 24.3 | -3.8 |
+| 2026-S27 | 289 | 27.0 | -10.9 |
+| 2026-S28 | 214 | 27.7 | -9.4 |
+| 2026-S29 | 171 | 27.0 | +3.3 |
+| 2026-S30 | 256 | 28.6 | -6.2 |
+| 2026-S31 | 281 | 30.5 | -11.8 |
+| 2026-S32 | 150 | 29.0 | +3.4 |
+| 2026-S33 | 306 | 31.4 | -9.5 |
+| 2026-S34 | 669 | 42.0 | -52.7 |
+| 2026-S35 | 544 | 47.7 | -40.3 |
+| 2026-S36 | 818 | 58.8 | -58.3 |
+| 2026-S37 | 544 | 62.0 | -36.0 |
+| 2026-S38 | 565 | 65.5 | -37.0 |
+| 2026-S39 | 627 | 69.8 | -42.1 |
+| 2026-S40 | 72 | 60.5 | +17.3 |
+| 2026-S41 | 420 | 61.0 | -9.2 |
+| 2026-S42 | 505 | 63.3 | -26.2 |
+| 2026-S43 | 239 | 58.8 | +4.7 |
+| 2026-S44 | 241 | 55.0 | +15.1 |
+| 2026-S45 | 514 | 58.4 | -20.9 |
+| 2026-S46 | 496 | 60.7 | -23.0 |
+| 2026-S47 | 253 | 57.0 | +2.5 |
+| 2026-S48 | 230 | 53.2 | +14.5 |
+| 2026-S49 | 357 | 52.9 | +5.0 |
+| 2026-S50 | 75 | 50.9 | +11.6 |
 
 ## Volumes hebdo
 
 | Semaine | Sport | Séances | Durée | Distance |
 |---|---|---|---|---|
+| 2026-S39 | lap_swimming | 2 | 1.3 h | 3.5 km |
+| 2026-S39 | paddelball | 1 | 1.4 h | 0.6 km |
+| 2026-S39 | road_biking | 1 | 3.5 h | 96.5 km |
+| 2026-S39 | tennis_v2 | 3 | 4.0 h | 2.5 km |
+| 2026-S40 | paddelball | 1 | 1.5 h | 1.0 km |
+| 2026-S40 | running | 1 | 0.7 h | 8.0 km |
+| 2026-S40 | tennis_v2 | 1 | 1.2 h | 0.5 km |
+| 2026-S40 | virtual_ride | 1 | 0.8 h | 14.9 km |
+| 2026-S41 | road_biking | 1 | 2.7 h | 75.3 km |
+| 2026-S41 | running | 1 | 0.8 h | 8.8 km |
+| 2026-S41 | tennis_v2 | 2 | 2.3 h | 1.2 km |
+| 2026-S41 | virtual_ride | 1 | 1.0 h | 26.5 km |
+| 2026-S42 | road_biking | 1 | 3.7 h | 96.6 km |
+| 2026-S42 | running | 2 | 1.7 h | 17.3 km |
+| 2026-S43 | paddelball | 1 | 1.4 h | 0.8 km |
+| 2026-S43 | running | 1 | 0.8 h | 8.0 km |
+| 2026-S43 | tennis_v2 | 2 | 2.8 h | 1.2 km |
+| 2026-S43 | virtual_ride | 2 | 2.9 h | 79.1 km |
+| 2026-S44 | lap_swimming | 1 | 0.6 h | 1.5 km |
+| 2026-S44 | running | 1 | 0.7 h | 8.0 km |
+| 2026-S44 | tennis_v2 | 2 | 2.9 h | 1.5 km |
+| 2026-S44 | virtual_ride | 2 | 2.4 h | 56.3 km |
+| 2026-S45 | lap_swimming | 1 | 0.8 h | 2.0 km |
+| 2026-S45 | road_biking | 1 | 2.7 h | 75.5 km |
+| 2026-S45 | tennis_v2 | 1 | 1.2 h | 0.8 km |
+| 2026-S45 | virtual_ride | 2 | 2.1 h | 63.7 km |
+| 2026-S46 | lap_swimming | 1 | 0.8 h | 2.0 km |
+| 2026-S46 | road_biking | 1 | 2.9 h | 80.4 km |
+| 2026-S46 | tennis_v2 | 2 | 2.4 h | 1.2 km |
+| 2026-S46 | virtual_ride | 1 | 1.0 h | 31.8 km |
+| 2026-S47 | indoor_cycling | 1 | 0.5 h | 16.4 km |
+| 2026-S47 | lap_swimming | 2 | 1.4 h | 4.1 km |
+| 2026-S47 | tennis_v2 | 2 | 2.4 h | 1.5 km |
+| 2026-S48 | lap_swimming | 1 | 0.7 h | 2.0 km |
+| 2026-S48 | running | 1 | 0.5 h | 5.0 km |
+| 2026-S48 | tennis_v2 | 2 | 2.6 h | 7.1 km |
+| 2026-S48 | virtual_ride | 2 | 2.5 h | 65.4 km |
+| 2026-S49 | indoor_cycling | 3 | 3.0 h | 92.4 km |
+| 2026-S49 | lap_swimming | 1 | 0.7 h | 2.0 km |
+| 2026-S49 | running | 2 | 1.6 h | 14.7 km |
+| 2026-S49 | tennis_v2 | 1 | 1.3 h | 5.5 km |
+| 2026-S50 | lap_swimming | 1 | 0.6 h | 1.5 km |
+| 2026-S50 | tennis_v2 | 1 | 1.2 h | 5.1 km |
+
+## Récapitulatif mensuel
+
+| Mois | Séances | Total | Vélo | Course | Nage |
+|---|---|---|---|---|---|
+| 2025-07 | 7 | 9.7 h | 6.6 h | 1.4 h | 1.7 h |
+| 2025-08 | 13 | 27.2 h | 13.4 h | 3.3 h | 0.9 h |
+| 2025-09 | 10 | 8.8 h | 3.7 h | 2.6 h | 1.3 h |
+| 2025-10 | 12 | 46.8 h | 1.8 h | 0.7 h | 0.8 h |
+| 2025-11 | 16 | 12.7 h | 3.0 h | 3.7 h | 2.8 h |
+| 2025-12 | 10 | 6.9 h | 3.4 h | 1.1 h | 0.0 h |
+| 2026-01 | 15 | 12.8 h | 2.5 h | 5.3 h | 0.5 h |
+| 2026-02 | 13 | 28.3 h | 0.8 h | 3.3 h | 0.0 h |
+| 2026-03 | 20 | 22.7 h | 12.1 h | 5.5 h | 0.6 h |
+| 2026-04 | 18 | 22.4 h | 11.2 h | 5.9 h | 0.0 h |
+| 2026-05 | 15 | 16.0 h | 3.1 h | 4.3 h | 0.0 h |
+| 2026-06 | 17 | 22.6 h | 8.0 h | 3.9 h | 0.7 h |
+| 2026-07 | 21 | 21.2 h | 5.3 h | 8.5 h | 3.1 h |
+| 2026-08 | 23 | 28.6 h | 15.3 h | 6.7 h | 4.9 h |
+| 2026-09 | 24 | 39.5 h | 15.2 h | 1.3 h | 3.3 h |
+| 2026-10 | 22 | 28.3 h | 6.5 h | 4.7 h | 0.6 h |
+| 2026-11 | 22 | 25.0 h | 6.1 h | 1.2 h | 3.6 h |
+| 2026-12 | 8 | 7.7 h | 3.0 h | 0.9 h | 1.3 h |
+
+## Répartition FC (40 dernières séances)
+
+| Zone | Plage | Temps | Part |
+|---|---|---|---|
+| Z1 | 113-128 | 13.2 h | 31 % |
+| Z2 | 128-142 | 19.5 h | 47 % |
+| Z3 | 142-156 | 8.4 h | 20 % |
+| Z4 | 156-170 | 0.9 h | 2 % |
+| Z5 | 170-184 | 0.0 h | 0 % |
 
 ## Wellness (30 derniers jours)
 
@@ -110,15 +220,67 @@ Détail nuit par nuit — hypnogramme, FC, VFC 5 min, respiration, SpO2, recharg
 - hill_force : 6
 - hill_endurance : 31
 - endurance_score : 6373
-- predi_5k_s : 1435
-- predi_10k_s : 3079
-- predi_semi_s : 7015
-- predi_marathon_s : 15740
+- predi_5k_s : 1436
+- predi_10k_s : 3081
+- predi_semi_s : 7019
+- predi_marathon_s : 15752
 
 ## 15 dernières séances
 
 | Date | Sport | Durée | Dist | D+ | Allure | FC | Puiss | TSS |
 |---|---|---|---|---|---|---|---|---|
+| 2026-11-23 | running | 30 min | 5.0 km | 80 m | 5:57 | 136.0 | 456 W | 25 |
+| 2026-11-24 | lap_swimming | 42 min | 2.0 km | - | 2:05 | 127.0 | - | 53 |
+| 2026-11-24 | tennis_v2 | 69 min | 0.5 km | - | 128:52 | 119.0 | - | 38 |
+| 2026-11-26 | virtual_ride | 71 min | 30.4 km | 456 m | 2:21 | 113.0 | 193 W | 33 |
+| 2026-11-27 | tennis_v2 | 86 min | 6.5 km | - | 13:09 | 120.0 | - | 48 |
+| 2026-11-29 | virtual_ride | 76 min | 35.0 km | 433 m | 2:10 | 111.0 | 190 W | 33 |
+| 2026-11-30 | running | 41 min | 6.7 km | 58 m | 6:07 | 130.0 | 422 W | 29 |
+| 2026-12-01 | lap_swimming | 42 min | 2.0 km | - | 2:04 | 129.0 | - | 56 |
+| 2026-12-01 | tennis_v2 | 77 min | 5.5 km | - | 14:07 | 112.0 | - | 35 |
+| 2026-12-02 | indoor_cycling | 90 min | 45.0 km | - | 2:00 | 109.0 | 156 W | 92 |
+| 2026-12-05 | running | 52 min | 8.0 km | 45 m | 6:33 | 127.0 | 372 W | 35 |
+| 2026-12-06 | indoor_cycling | 61 min | 31.4 km | - | 1:56 | 112.0 | 169 W | 72 |
+| 2026-12-06 | indoor_cycling | 31 min | 16.0 km | - | 1:54 | 124.0 | 173 W | 38 |
+| 2026-12-08 | lap_swimming | 36 min | 1.5 km | - | 2:25 | 118.0 | - | 30 |
+| 2026-12-08 | tennis_v2 | 73 min | 5.1 km | - | 14:14 | 124.0 | - | 45 |
+
+## Fichiers de séance disponibles
+
+Un fichier par séance, avec tours, signal fin et métriques dérivées.
+
+| Date | Sport | Découpl. | Neg. split | Fichier |
+|---|---|---|---|---|
+| 2026-11-02 | virtual_ride | 2.8 % | oui | `seances/2026-11-02_virtual_ride_24935964892.md` |
+| 2026-11-03 | tennis_v2 | -29.4 % | oui | `seances/2026-11-03_tennis_v2_24972558387.md` |
+| 2026-11-05 | virtual_ride | 4.8 % | oui | `seances/2026-11-05_virtual_ride_24972206421.md` |
+| 2026-11-07 | lap_swimming | - | - | `seances/2026-11-07_lap_swimming_24995818420.md` |
+| 2026-11-08 | road_biking | -3.0 % | oui | `seances/2026-11-08_road_biking_25006342541.md` |
+| 2026-11-10 | tennis_v2 | 17.3 % | non | `seances/2026-11-10_tennis_v2_25036005767.md` |
+| 2026-11-12 | virtual_ride | 5.4 % | oui | `seances/2026-11-12_virtual_ride_25051163967.md` |
+| 2026-11-13 | tennis_v2 | -0.9 % | oui | `seances/2026-11-13_tennis_v2_25068685166.md` |
+| 2026-11-14 | lap_swimming | - | - | `seances/2026-11-14_lap_swimming_25073811459.md` |
+| 2026-11-14 | road_biking | 4.5 % | non | `seances/2026-11-14_road_biking_25078296965.md` |
+| 2026-11-17 | lap_swimming | - | - | `seances/2026-11-17_lap_swimming_25111714602.md` |
+| 2026-11-17 | tennis_v2 | -73.2 % | oui | `seances/2026-11-17_tennis_v2_25113037178.md` |
+| 2026-11-20 | tennis_v2 | 37.3 % | non | `seances/2026-11-20_tennis_v2_25144679489.md` |
+| 2026-11-21 | lap_swimming | - | - | `seances/2026-11-21_lap_swimming_25150305478.md` |
+| 2026-11-22 | indoor_cycling | -2.8 % | oui | `seances/2026-11-22_indoor_cycling_25163841842.md` |
+| 2026-11-23 | running | 9.4 % | non | `seances/2026-11-23_running_25169604846.md` |
+| 2026-11-24 | lap_swimming | - | - | `seances/2026-11-24_lap_swimming_25188819993.md` |
+| 2026-11-24 | tennis_v2 | -200.9 % | oui | `seances/2026-11-24_tennis_v2_25188820115.md` |
+| 2026-11-26 | virtual_ride | -88.7 % | oui | `seances/2026-11-26_virtual_ride_25208182159.md` |
+| 2026-11-27 | tennis_v2 | 44.8 % | non | `seances/2026-11-27_tennis_v2_25219008963.md` |
+| 2026-11-29 | virtual_ride | -17.4 % | oui | `seances/2026-11-29_virtual_ride_25233679892.md` |
+| 2026-11-30 | running | 6.8 % | oui | `seances/2026-11-30_running_25242174538.md` |
+| 2026-12-01 | lap_swimming | - | - | `seances/2026-12-01_lap_swimming_25259859570.md` |
+| 2026-12-01 | tennis_v2 | -17.7 % | oui | `seances/2026-12-01_tennis_v2_25261236932.md` |
+| 2026-12-02 | indoor_cycling | 2.8 % | oui | `seances/2026-12-02_indoor_cycling_25270364831.md` |
+| 2026-12-05 | running | 6.0 % | non | `seances/2026-12-05_running_25299817345.md` |
+| 2026-12-06 | indoor_cycling | 5.0 % | oui | `seances/2026-12-06_indoor_cycling_25313493544.md` |
+| 2026-12-06 | indoor_cycling | 3.6 % | oui | `seances/2026-12-06_indoor_cycling_25313723432.md` |
+| 2026-12-08 | lap_swimming | - | - | `seances/2026-12-08_lap_swimming_25334375711.md` |
+| 2026-12-08 | tennis_v2 | 19.0 % | non | `seances/2026-12-08_tennis_v2_25335974911.md` |
 
 ---
 
