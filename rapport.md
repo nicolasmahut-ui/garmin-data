@@ -1,6 +1,6 @@
-# Coach — J--95 avant Gérardmer XL
+# Coach — J--96 avant Gérardmer XL
 
-*mercredi 9 décembre 2026* · course le samedi 5 septembre 2026
+*jeudi 10 décembre 2026* · course le samedi 5 septembre 2026
 
 ---
 
@@ -93,15 +93,15 @@ Bloc en cours depuis le 2026-06-22 (lendemain de Deauville).
 | Natation continue de 1 900 m | ✅ | 3000 m | 3000 m |
 | Trois semaines à 3 natations ou plus | ⬜ | 0 sem. sur 6 | 1 sem. au total |
 
-**Charge** : CTL **50.9** (-3.5 sur 7 j) · ATL 39.4 · TSB +11.6
+**Charge** : CTL **49.7** (-3.4 sur 7 j) · ATL 33.7 · TSB +16.0
 
-Trajectoire : 51 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
+Trajectoire : 50 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
 
 ---
 
 ## 5. Demain
 
-**2026-12-10** — repos ou séance libre très facile.
+**2026-12-11** — repos ou séance libre très facile.
 
 **Vigilance** : récupération incomplète. Fais la séance mais dans le bas des zones.
 
