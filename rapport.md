@@ -6,7 +6,7 @@
 
 ## 1. Ta séance
 
-### 2026-12-08 · tennis_v2 · 73 min
+### 2026-12-10 · running · 50 min
 
 *Séance hors plan.*
 
@@ -14,22 +14,25 @@
 
 | | Séance | Réf. 10 dernières |
 |---|---|---|
-| Distance | **5.1 km** | 1.8 km |
-| FC moyenne | **124** | 117 |
-| FC max | **164** | 161 |
-| Cadence | **76** | 32 |
-| TSS | **45** | 39 |
-| Découplage | **19.0 %** | -21.7 % |
-| Dérive cardiaque | **11.5 bpm** | 4.4 bpm |
-| Meilleur 1 km | 9:49 | 37:21 |
-| Allure | **14:14/km** | 95:22/km |
-| Negative split | **non** (-11.1 %) | 5/10 fois |
+| Distance | **8.0 km** | 7.5 km |
+| Dénivelé | **115 m** | 75 m |
+| FC moyenne | **140** | 136 |
+| FC max | **155** | 150 |
+| Puissance norm. | **413 W** | 432 W |
+| Cadence | **151** | 147 |
+| TSS | **46** | 36 |
+| Découplage | **11.0 %** | 6.0 % |
+| Dérive cardiaque | **9.3 bpm** | 10.9 bpm |
+| Meilleur 1 km | 5:46 | 5:26 |
+| Allure | **6:11/km** | 5:43/km |
+| Negative split | **non** (-5.0 %) | 7/10 fois |
+| Météo | 11 °C · 94 % hum. | |
 
-Zones FC : **Z1** 31 % · **Z2** 44 % · **Z3** 23 % · **Z4** 2 %
+Zones FC : **Z1** 1 % · **Z2** 16 % · **Z3** 83 % · **Z4** 0 %
 
-**Lecture** — Découplage 19.0 % — départ trop rapide pour la durée. Sur un XL, ce profil mène au mur. Pas de negative split — à corriger sur les sorties longues.
+**Lecture** — Découplage 11.0 % — départ trop rapide pour la durée. Sur un XL, ce profil mène au mur. Pas de negative split — à corriger sur les sorties longues.
 
-Tours, signal fin et trace : `seances/2026-12-08_tennis_v2_25335974911.md`
+Tours, signal fin et trace : `seances/2026-12-10_running_25352069236.md`
 
 ---
 
@@ -41,8 +44,8 @@ Tours, signal fin et trace : `seances/2026-12-08_tennis_v2_25335974911.md`
 | T1 | **0 h 05** | 0 h 05 | +0 min |  |
 | Vélo 90 km / 1 200 m | **3 h 39** | 4 h 10 | -31 min | modèle sur 15 sorties |
 | T2 | **0 h 04** | 0 h 04 | +0 min |  |
-| Course 21,1 km | **2 h 14** | 2 h 25 | -11 min | 6:21/km projeté |
-| **TOTAL** | **6 h 44** | 7 h 25 | **-41 min** | |
+| Course 21,1 km | **2 h 15** | 2 h 25 | -10 min | 6:22/km projeté |
+| **TOTAL** | **6 h 45** | 7 h 25 | **-40 min** | |
 
 **Tu es en avance sur la cible.** Elle sera révisée à la hausse.
 
@@ -52,29 +55,29 @@ Tours, signal fin et trace : `seances/2026-12-08_tennis_v2_25335974911.md`
 
 ## 3. Ton sommeil et cette séance
 
-**La nuit qui a précédé** (2026-12-08)
+**La nuit qui a précédé** (2026-12-10)
 
 | | Valeur | Moyenne 28 j | Cible |
 |---|---|---|---|
-| Durée | 8.3 h | 7.7 h | 8 h |
-| Profond | 58 min | 75 min | 16-33 % |
-| REM | 89 min (18 %) | 79 min | 21-31 % |
-| Score | 89 | 82.1 | |
-| VFC | 92 ms | 89 ms | base 82-120 |
+| Durée | 7.8 h | 7.7 h | 8 h |
+| Profond | 81 min | 75 min | 16-33 % |
+| REM | 77 min (16 %) | 79 min | 21-31 % |
+| Score | 88 | 82.1 | |
+| VFC | 89 ms | 89 ms | base 81-119 |
 | FC repos | - | - | |
-| Readiness | 57 | 59 | |
-| Récupération restante | 32 h | | |
+| Readiness | 59 | 58 | |
+| Récupération restante | 27 h | | |
 
 **Ce que ton historique démontre**
 
-Sur 90 séances appariées à la nuit précédente, en séparant au readiness médian de 57 :
+Sur 91 séances appariées à la nuit précédente, en séparant au readiness médian de 57 :
 
 | | Après bonne nuit | Après mauvaise nuit | Écart |
 |---|---|---|---|
-| Découplage moyen | **3.4 %** | **-0.5 %** | -4.0 pt |
+| Découplage moyen | **3.6 %** | **-0.5 %** | -4.1 pt |
 | Sommeil | 7.6 h | 6.9 h | |
-| REM | 88.2 min | 78.5 min | |
-| VFC | 102.9 ms | 92.2 ms | |
+| REM | 88.0 min | 78.5 min | |
+| VFC | 102.6 ms | 92.2 ms | |
 
 **Conclusion : pas d'effet net mesurable pour l'instant.** Tu encaisses bien les nuits moyennes.
 
@@ -93,9 +96,9 @@ Bloc en cours depuis le 2026-06-22 (lendemain de Deauville).
 | Natation continue de 1 900 m | ✅ | 3000 m | 3000 m |
 | Trois semaines à 3 natations ou plus | ⬜ | 0 sem. sur 6 | 1 sem. au total |
 
-**Charge** : CTL **49.7** (-3.4 sur 7 j) · ATL 33.7 · TSB +16.0
+**Charge** : CTL **50.8** (-2.3 sur 7 j) · ATL 40.3 · TSB +10.5
 
-Trajectoire : 50 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
+Trajectoire : 51 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
 
 ---
 
