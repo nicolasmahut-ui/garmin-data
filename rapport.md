@@ -6,7 +6,7 @@
 
 ## 1. Ta séance
 
-### 2026-12-11 · tennis_v2 · 70 min
+### 2026-12-11 · tennis_v2 · 81 min
 
 *Séance hors plan.*
 
@@ -14,22 +14,22 @@
 
 | | Séance | Réf. 10 dernières |
 |---|---|---|
-| Distance | **5.1 km** | 2.2 km |
-| FC moyenne | **122** | 116 |
-| FC max | **157** | 162 |
-| Cadence | **80** | 38 |
-| TSS | **41** | 39 |
-| Découplage | **13.9 %** | -19.6 % |
-| Dérive cardiaque | **6.1 bpm** | 6.1 bpm |
-| Meilleur 1 km | 11:33 | 33:54 |
-| Allure | **13:47/km** | 80:51/km |
-| Negative split | **non** (-9.5 %) | 5/10 fois |
+| Distance | **5.6 km** | 2.6 km |
+| FC moyenne | **116** | 119 |
+| FC max | **160** | 164 |
+| Cadence | **79** | 44 |
+| TSS | **40** | 40 |
+| Découplage | **16.2 %** | -19.0 % |
+| Dérive cardiaque | **9.6 bpm** | 6.6 bpm |
+| Meilleur 1 km | 9:30 | 31:25 |
+| Allure | **14:25/km** | 71:42/km |
+| Negative split | **non** (-9.0 %) | 5/10 fois |
 
-Zones FC : **Z1** 31 % · **Z2** 53 % · **Z3** 16 % · **Z4** 0 %
+Zones FC : **Z1** 34 % · **Z2** 57 % · **Z3** 8 % · **Z4** 0 %
 
-**Lecture** — Découplage 13.9 % — départ trop rapide pour la durée. Sur un XL, ce profil mène au mur. Pas de negative split — à corriger sur les sorties longues.
+**Lecture** — Découplage 16.2 % — départ trop rapide pour la durée. Sur un XL, ce profil mène au mur. Pas de negative split — à corriger sur les sorties longues.
 
-Tours, signal fin et trace : `seances/2026-12-11_tennis_v2_25362035077.md`
+Tours, signal fin et trace : `seances/2026-12-11_tennis_v2_25365818990.md`
 
 ---
 
@@ -62,19 +62,19 @@ Tours, signal fin et trace : `seances/2026-12-11_tennis_v2_25362035077.md`
 | Score | 87 | 82.1 | |
 | VFC | 91 ms | 89 ms | base 81-119 |
 | FC repos | - | - | |
-| Readiness | 65 | 58 | |
-| Récupération restante | 17 h | | |
+| Readiness | 70 | 58 | |
+| Récupération restante | 10 h | | |
 
 **Ce que ton historique démontre**
 
-Sur 91 séances appariées à la nuit précédente, en séparant au readiness médian de 57 :
+Sur 92 séances appariées à la nuit précédente, en séparant au readiness médian de 57 :
 
 | | Après bonne nuit | Après mauvaise nuit | Écart |
 |---|---|---|---|
-| Découplage moyen | **4.4 %** | **-0.5 %** | -5.0 pt |
+| Découplage moyen | **4.7 %** | **-0.5 %** | -5.2 pt |
 | Sommeil | 7.6 h | 6.9 h | |
-| REM | 87.7 min | 78.5 min | |
-| VFC | 102.0 ms | 92.2 ms | |
+| REM | 87.4 min | 78.5 min | |
+| VFC | 101.8 ms | 92.2 ms | |
 
 **Conclusion : pas d'effet net mesurable pour l'instant.** Tu encaisses bien les nuits moyennes.
 
@@ -93,9 +93,9 @@ Bloc en cours depuis le 2026-06-22 (lendemain de Deauville).
 | Natation continue de 1 900 m | ✅ | 3000 m | 3000 m |
 | Trois semaines à 3 natations ou plus | ⬜ | 0 sem. sur 6 | 1 sem. au total |
 
-**Charge** : CTL **50.6** (-1.3 sur 7 j) · ATL 40.4 · TSB +10.2
+**Charge** : CTL **51.5** (-0.4 sur 7 j) · ATL 46.2 · TSB +5.4
 
-Trajectoire : 51 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
+Trajectoire : 52 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
 
 ---
 
