@@ -1,6 +1,6 @@
-# Coach — J--96 avant Gérardmer XL
+# Coach — J--97 avant Gérardmer XL
 
-*jeudi 10 décembre 2026* · course le samedi 5 septembre 2026
+*vendredi 11 décembre 2026* · course le samedi 5 septembre 2026
 
 ---
 
@@ -60,9 +60,9 @@ Tours, signal fin et trace : `seances/2026-12-10_running_25352069236.md`
 | | Valeur | Moyenne 28 j | Cible |
 |---|---|---|---|
 | Durée | 7.8 h | 7.7 h | 8 h |
-| Profond | 81 min | 75 min | 16-33 % |
-| REM | 77 min (16 %) | 79 min | 21-31 % |
-| Score | 88 | 82.1 | |
+| Profond | 81 min | 74 min | 16-33 % |
+| REM | 77 min (16 %) | 78 min | 21-31 % |
+| Score | 88 | 81.9 | |
 | VFC | 89 ms | 89 ms | base 81-119 |
 | FC repos | - | - | |
 | Readiness | 59 | 58 | |
@@ -70,14 +70,14 @@ Tours, signal fin et trace : `seances/2026-12-10_running_25352069236.md`
 
 **Ce que ton historique démontre**
 
-Sur 91 séances appariées à la nuit précédente, en séparant au readiness médian de 57 :
+Sur 90 séances appariées à la nuit précédente, en séparant au readiness médian de 57 :
 
 | | Après bonne nuit | Après mauvaise nuit | Écart |
 |---|---|---|---|
-| Découplage moyen | **3.6 %** | **-0.5 %** | -4.1 pt |
+| Découplage moyen | **4.2 %** | **-0.5 %** | -4.8 pt |
 | Sommeil | 7.6 h | 6.9 h | |
 | REM | 88.0 min | 78.5 min | |
-| VFC | 102.6 ms | 92.2 ms | |
+| VFC | 102.3 ms | 92.2 ms | |
 
 **Conclusion : pas d'effet net mesurable pour l'instant.** Tu encaisses bien les nuits moyennes.
 
@@ -96,15 +96,15 @@ Bloc en cours depuis le 2026-06-22 (lendemain de Deauville).
 | Natation continue de 1 900 m | ✅ | 3000 m | 3000 m |
 | Trois semaines à 3 natations ou plus | ⬜ | 0 sem. sur 6 | 1 sem. au total |
 
-**Charge** : CTL **50.8** (-2.3 sur 7 j) · ATL 40.3 · TSB +10.5
+**Charge** : CTL **49.6** (-2.3 sur 7 j) · ATL 34.5 · TSB +15.1
 
-Trajectoire : 51 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
+Trajectoire : 50 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
 
 ---
 
 ## 5. Demain
 
-**2026-12-11** — repos ou séance libre très facile.
+**2026-12-12** — repos ou séance libre très facile.
 
 **Vigilance** : récupération incomplète. Fais la séance mais dans le bas des zones.
 
