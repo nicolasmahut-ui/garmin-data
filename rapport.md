@@ -59,10 +59,10 @@ Tours, signal fin et trace : `seances/2026-12-12_running_25373811342.md`
 
 | | Valeur | Moyenne 28 j | Cible |
 |---|---|---|---|
-| Durée | 8.2 h | 7.8 h | 8 h |
-| Profond | 49 min | 71 min | 16-33 % |
+| Durée | 8.2 h | 7.7 h | 8 h |
+| Profond | 49 min | 70 min | 16-33 % |
 | REM | 100 min (20 %) | 81 min | 21-31 % |
-| Score | 84 | 83.6 | |
+| Score | 84 | 83.2 | |
 | VFC | 98 ms | 92 ms | base 81-118 |
 | FC repos | - | - | |
 | Readiness | 54 | 62 | |
