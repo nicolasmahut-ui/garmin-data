@@ -153,13 +153,13 @@ Repères : FCmax 184 · FCrepos 43 · seuil 166 · FTP 200 W · CSS 1:55/100 m
 | 2026-12-11 | - | 91 | 8.0 h | 87 | 70 | - | - |
 | 2026-12-12 | - | 98 | 8.2 h | 84 | 54 | 89.7 kg | 49.5 |
 | 2026-12-13 | - | 86 | 5.8 h | 73 | 64 | - | - |
-| 2026-12-14 | - | - | - | - | - | - | - |
+| 2026-12-14 | - | 108 | 8.5 h | 88 | 84 | - | - |
 
 ### Tendances 7 j vs 28 j
 
-- VFC : 87.7 vs 91.6 (-4.0)
-- Sommeil : 7.5 vs 7.8 (-0.3)
-- Readiness : 60.7 vs 64.1 (-3.5)
+- VFC : 90.6 vs 92.2 (-1.6)
+- Sommeil : 7.7 vs 7.8 (-0.2)
+- Readiness : 64.0 vs 64.9 (-0.9)
 - Poids : 89.7 kg (+1.7 kg depuis le 2025-07-24)
 
 ## Récupération (14 derniers jours)
@@ -179,6 +179,7 @@ Repères : FCmax 184 · FCrepos 43 · seuil 166 · FTP 200 W · CSS 1:55/100 m
 | 2026-12-11 | 70 | 10 h | 79 % | 87 | - |
 | 2026-12-12 | 54 | 27 h | 86 % | 84 | - |
 | 2026-12-13 | 64 | 11 h | 89 % | 73 | - |
+| 2026-12-14 | 84 | 0 h | 100 % | 88 | - |
 
 ## Structure du sommeil (30 derniers jours)
 
@@ -213,6 +214,7 @@ Repères : FCmax 184 · FCrepos 43 · seuil 166 · FTP 200 W · CSS 1:55/100 m
 | 2026-12-11 | 8.0 h | 46 min | 358 min | 75 min | 6 min | 87 | 91 |
 | 2026-12-12 | 8.2 h | 49 min | 342 min | 100 min | 33 min | 84 | 98 |
 | 2026-12-13 | 5.8 h | 43 min | 233 min | 74 min | 3 min | 73 | 86 |
+| 2026-12-14 | 8.5 h | 66 min | 359 min | 85 min | 11 min | 88 | 108 |
 
 Détail nuit par nuit — hypnogramme, FC, VFC 5 min, respiration, SpO2, recharge Body Battery — dans le dossier `nuits/`.
 
@@ -221,11 +223,11 @@ Détail nuit par nuit — hypnogramme, FC, VFC 5 min, respiration, SpO2, recharg
 - hill_score : 37
 - hill_force : 6
 - hill_endurance : 31
-- endurance_score : 6237
-- predi_5k_s : 1468
-- predi_10k_s : 3124
-- predi_semi_s : 7145
-- predi_marathon_s : 16078
+- endurance_score : 6250
+- predi_5k_s : 1469
+- predi_10k_s : 3126
+- predi_semi_s : 7149
+- predi_marathon_s : 16087
 
 ## 15 dernières séances
 
