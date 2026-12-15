@@ -6,7 +6,7 @@
 
 ## 1. Ta séance
 
-### 2026-12-13 · indoor_cycling · 26 min
+### 2026-12-15 · indoor_cycling · 60 min
 
 *Séance hors plan.*
 
@@ -14,23 +14,23 @@
 
 | | Séance | Réf. 10 dernières |
 |---|---|---|
-| Distance | **11.7 km** | 28.1 km |
-| FC moyenne | **113** | 117 |
-| FC max | **141** | 139 |
-| Puissance norm. | **215 W** | 184 W |
-| Cadence | **68** | 76 |
-| TSS | **50** | 62 |
-| Découplage | **-15.7 %** | 7.9 % |
-| Dérive cardiaque | **15.0 bpm** | 9.2 bpm |
-| Meilleur 20 min | **203 W** | 187 W |
-| Allure | **2:13/km** | 2:13/km |
-| Negative split | **oui** (32.2 %) | 5/10 fois |
+| Distance | **28.5 km** | 27.5 km |
+| FC moyenne | **100** | 117 |
+| FC max | **111** | 138 |
+| Puissance norm. | **138 W** | 186 W |
+| Cadence | **77** | 76 |
+| TSS | **48** | 61 |
+| Découplage | **-1.1 %** | 5.0 % |
+| Dérive cardiaque | **4.8 bpm** | 9.5 bpm |
+| Meilleur 20 min | **142 W** | 188 W |
+| Allure | **2:06/km** | 2:10/km |
+| Negative split | **oui** (6.0 %) | 6/10 fois |
 
-Zones FC : **Z1** 65 % · **Z2** 20 % · **Z3** 15 %
+Zones FC : **Z1** 100 %
 
-**Lecture** — Découplage -15.7 % — allure parfaitement tenue, c'est exactement le comportement de course. Negative split réussi : c'est ce qui a manqué à Fréjus.
+**Lecture** — Découplage -1.1 % — allure parfaitement tenue, c'est exactement le comportement de course. Negative split réussi : c'est ce qui a manqué à Fréjus.
 
-Tours, signal fin et trace : `seances/2026-12-13_indoor_cycling_25380965636.md`
+Tours, signal fin et trace : `seances/2026-12-15_indoor_cycling_25399762982.md`
 
 ---
 
@@ -53,29 +53,28 @@ Tours, signal fin et trace : `seances/2026-12-13_indoor_cycling_25380965636.md`
 
 ## 3. Ton sommeil et cette séance
 
-**La nuit qui a précédé** (2026-12-13)
+**La nuit qui a précédé** (2026-12-15)
 
 | | Valeur | Moyenne 28 j | Cible |
 |---|---|---|---|
-| Durée | 5.8 h | 7.7 h | 8 h |
-| Profond | 43 min | 70 min | 16-33 % |
-| REM | 74 min (21 %) | 81 min | 21-31 % |
-| Score | 73 | 83.2 | |
-| VFC | 86 ms | 92 ms | base 81-118 |
+| Durée | 6.3 h | 7.7 h | 8 h |
+| Profond | 65 min | 70 min | 16-33 % |
+| REM | 81 min (21 %) | 81 min | 21-31 % |
+| Score | 79 | 83.2 | |
+| VFC | 106 ms | 92 ms | base 81-117 |
 | FC repos | - | - | |
-| Readiness | 64 | 67 | |
-| Récupération restante | 11 h | | |
+| Readiness | 80 | 67 | |
 
 **Ce que ton historique démontre**
 
-Sur 94 séances appariées à la nuit précédente, en séparant au readiness médian de 57 :
+Sur 95 séances appariées à la nuit précédente, en séparant au readiness médian de 57 :
 
 | | Après bonne nuit | Après mauvaise nuit | Écart |
 |---|---|---|---|
-| Découplage moyen | **4.3 %** | **-0.3 %** | -4.6 pt |
+| Découplage moyen | **4.2 %** | **-0.3 %** | -4.5 pt |
 | Sommeil | 7.5 h | 6.9 h | |
-| REM | 87.1 min | 79.1 min | |
-| VFC | 101.5 ms | 92.3 ms | |
+| REM | 86.9 min | 79.1 min | |
+| VFC | 101.6 ms | 92.3 ms | |
 
 **Conclusion : pas d'effet net mesurable pour l'instant.** Tu encaisses bien les nuits moyennes.
 
@@ -94,9 +93,9 @@ Bloc en cours depuis le 2026-06-22 (lendemain de Deauville).
 | Natation continue de 1 900 m | ✅ | 3000 m | 3000 m |
 | Trois semaines à 3 natations ou plus | ⬜ | 0 sem. sur 6 | 1 sem. au total |
 
-**Charge** : CTL **49.1** (-3.1 sur 7 j) · ATL 34.9 · TSB +14.2
+**Charge** : CTL **50.2** (-2.0 sur 7 j) · ATL 41.6 · TSB +8.6
 
-Trajectoire : 49 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
+Trajectoire : 50 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
 
 ---
 
