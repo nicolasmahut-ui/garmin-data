@@ -1,12 +1,12 @@
 # Bilan Garmin — 15/12/2026
 
-292 séances du 2025-07-24 au 2026-12-15
+293 séances du 2025-07-24 au 2026-12-15
 Repères : FCmax 184 · FCrepos 43 · seuil 166 · FTP 200 W · CSS 1:55/100 m
 
 ## Charge
 
-- **CTL 50.2** (forme de fond, -2.0 sur 7 j)
-- ATL 41.6 (fatigue) · TSB +8.6 (fraîcheur)
+- **CTL 51.3** (forme de fond, -0.9 sur 7 j)
+- ATL 48.1 (fatigue) · TSB +3.2 (fraîcheur)
 
 | Semaine | TSS | CTL | TSB |
 |---|---|---|---|
@@ -35,7 +35,7 @@ Repères : FCmax 184 · FCrepos 43 · seuil 166 · FTP 200 W · CSS 1:55/100 m
 | 2026-S48 | 230 | 53.2 | +14.5 |
 | 2026-S49 | 357 | 52.9 | +5.0 |
 | 2026-S50 | 304 | 51.5 | +4.1 |
-| 2026-S51 | 48 | 50.2 | +8.6 |
+| 2026-S51 | 93 | 51.3 | +3.2 |
 
 ## Volumes hebdo
 
@@ -83,6 +83,7 @@ Repères : FCmax 184 · FCrepos 43 · seuil 166 · FTP 200 W · CSS 1:55/100 m
 | 2026-S50 | running | 2 | 1.8 h | 17.1 km |
 | 2026-S50 | tennis_v2 | 3 | 3.7 h | 15.8 km |
 | 2026-S51 | indoor_cycling | 1 | 1.0 h | 28.5 km |
+| 2026-S51 | tennis_v2 | 1 | 1.2 h | 5.3 km |
 
 ## Récapitulatif mensuel
 
@@ -105,16 +106,16 @@ Repères : FCmax 184 · FCrepos 43 · seuil 166 · FTP 200 W · CSS 1:55/100 m
 | 2026-09 | 24 | 39.5 h | 15.2 h | 1.3 h | 3.3 h |
 | 2026-10 | 22 | 28.3 h | 6.5 h | 4.7 h | 0.6 h |
 | 2026-11 | 22 | 25.0 h | 6.1 h | 1.2 h | 3.6 h |
-| 2026-12 | 14 | 13.4 h | 4.5 h | 2.6 h | 1.3 h |
+| 2026-12 | 15 | 14.6 h | 4.5 h | 2.6 h | 1.3 h |
 
 ## Répartition FC (40 dernières séances)
 
 | Zone | Plage | Temps | Part |
 |---|---|---|---|
-| Z1 | 113-128 | 13.2 h | 32 % |
-| Z2 | 128-142 | 18.9 h | 46 % |
-| Z3 | 142-156 | 8.2 h | 20 % |
-| Z4 | 156-170 | 0.8 h | 2 % |
+| Z1 | 113-128 | 13.4 h | 33 % |
+| Z2 | 128-142 | 18.4 h | 45 % |
+| Z3 | 142-156 | 8.4 h | 21 % |
+| Z4 | 156-170 | 0.9 h | 2 % |
 | Z5 | 170-184 | 0.0 h | 0 % |
 
 ## Wellness (30 derniers jours)
@@ -150,13 +151,13 @@ Repères : FCmax 184 · FCrepos 43 · seuil 166 · FTP 200 W · CSS 1:55/100 m
 | 2026-12-12 | - | 98 | 8.2 h | 84 | 54 | 89.7 kg | 49.5 |
 | 2026-12-13 | - | 86 | 5.8 h | 73 | 64 | - | - |
 | 2026-12-14 | - | 108 | 8.5 h | 88 | 84 | - | - |
-| 2026-12-15 | - | 106 | 6.3 h | 79 | 75 | - | - |
+| 2026-12-15 | - | 106 | 6.3 h | 79 | 62 | - | - |
 
 ### Tendances 7 j vs 28 j
 
 - VFC : 92.6 vs 92.0 (+0.5)
 - Sommeil : 7.4 vs 7.7 (-0.3)
-- Readiness : 66.6 vs 66.6 (-0.1)
+- Readiness : 64.7 vs 66.2 (-1.5)
 - Poids : 89.7 kg (+1.7 kg depuis le 2025-07-24)
 
 ## Récupération (14 derniers jours)
@@ -176,7 +177,7 @@ Repères : FCmax 184 · FCrepos 43 · seuil 166 · FTP 200 W · CSS 1:55/100 m
 | 2026-12-12 | 54 | 27 h | 86 % | 84 | - |
 | 2026-12-13 | 64 | 11 h | 89 % | 73 | - |
 | 2026-12-14 | 84 | 0 h | 100 % | 88 | - |
-| 2026-12-15 | 75 | 6 h | 100 % | 79 | - |
+| 2026-12-15 | 62 | 24 h | 100 % | 79 | - |
 
 ## Structure du sommeil (30 derniers jours)
 
@@ -230,7 +231,6 @@ Détail nuit par nuit — hypnogramme, FC, VFC 5 min, respiration, SpO2, recharg
 
 | Date | Sport | Durée | Dist | D+ | Allure | FC | Puiss | TSS |
 |---|---|---|---|---|---|---|---|---|
-| 2026-11-30 | running | 41 min | 6.7 km | 58 m | 6:07 | 130.0 | 422 W | 29 |
 | 2026-12-01 | lap_swimming | 42 min | 2.0 km | - | 2:04 | 129.0 | - | 56 |
 | 2026-12-01 | tennis_v2 | 77 min | 5.5 km | - | 14:07 | 112.0 | - | 35 |
 | 2026-12-02 | indoor_cycling | 90 min | 45.0 km | - | 2:00 | 109.0 | 156 W | 92 |
@@ -245,6 +245,7 @@ Détail nuit par nuit — hypnogramme, FC, VFC 5 min, respiration, SpO2, recharg
 | 2026-12-12 | running | 57 min | 9.1 km | 66 m | 6:13 | 140.0 | 389 W | 52 |
 | 2026-12-13 | indoor_cycling | 26 min | 11.7 km | - | 2:13 | 113.0 | 215 W | 50 |
 | 2026-12-15 | indoor_cycling | 60 min | 28.5 km | - | 2:06 | 100.0 | 138 W | 48 |
+| 2026-12-15 | tennis_v2 | 73 min | 5.3 km | - | 13:41 | 124.0 | - | 45 |
 
 ## Fichiers de séance disponibles
 
@@ -252,7 +253,6 @@ Un fichier par séance, avec tours, signal fin et métriques dérivées.
 
 | Date | Sport | Découpl. | Neg. split | Fichier |
 |---|---|---|---|---|
-| 2026-11-12 | virtual_ride | 5.4 % | oui | `seances/2026-11-12_virtual_ride_25051163967.md` |
 | 2026-11-13 | tennis_v2 | -0.9 % | oui | `seances/2026-11-13_tennis_v2_25068685166.md` |
 | 2026-11-14 | lap_swimming | - | - | `seances/2026-11-14_lap_swimming_25073811459.md` |
 | 2026-11-14 | road_biking | 4.5 % | non | `seances/2026-11-14_road_biking_25078296965.md` |
@@ -282,6 +282,7 @@ Un fichier par séance, avec tours, signal fin et métriques dérivées.
 | 2026-12-12 | running | 8.1 % | non | `seances/2026-12-12_running_25373811342.md` |
 | 2026-12-13 | indoor_cycling | -15.7 % | oui | `seances/2026-12-13_indoor_cycling_25380965636.md` |
 | 2026-12-15 | indoor_cycling | -1.1 % | oui | `seances/2026-12-15_indoor_cycling_25399762982.md` |
+| 2026-12-15 | tennis_v2 | 25.8 % | non | `seances/2026-12-15_tennis_v2_25407671612.md` |
 
 ---
 
