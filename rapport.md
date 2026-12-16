@@ -1,6 +1,6 @@
-# Coach — J--101 avant Gérardmer XL
+# Coach — J--102 avant Gérardmer XL
 
-*mardi 15 décembre 2026* · course le samedi 5 septembre 2026
+*mercredi 16 décembre 2026* · course le samedi 5 septembre 2026
 
 ---
 
@@ -57,24 +57,24 @@ Tours, signal fin et trace : `seances/2026-12-15_tennis_v2_25407671612.md`
 | | Valeur | Moyenne 28 j | Cible |
 |---|---|---|---|
 | Durée | 6.3 h | 7.7 h | 8 h |
-| Profond | 65 min | 70 min | 16-33 % |
-| REM | 81 min (21 %) | 81 min | 21-31 % |
-| Score | 79 | 83.2 | |
-| VFC | 106 ms | 92 ms | base 81-117 |
+| Profond | 65 min | 69 min | 16-33 % |
+| REM | 81 min (21 %) | 82 min | 21-31 % |
+| Score | 79 | 83.6 | |
+| VFC | 106 ms | 93 ms | base 81-117 |
 | FC repos | - | - | |
-| Readiness | 62 | 66 | |
+| Readiness | 62 | 67 | |
 | Récupération restante | 24 h | | |
 
 **Ce que ton historique démontre**
 
-Sur 96 séances appariées à la nuit précédente, en séparant au readiness médian de 58 :
+Sur 95 séances appariées à la nuit précédente, en séparant au readiness médian de 57 :
 
 | | Après bonne nuit | Après mauvaise nuit | Écart |
 |---|---|---|---|
-| Découplage moyen | **3.7 %** | **1.0 %** | -2.7 pt |
-| Sommeil | 7.5 h | 7.0 h | |
-| REM | 86.4 min | 80.2 min | |
-| VFC | 102.5 ms | 92.5 ms | |
+| Découplage moyen | **4.5 %** | **-0.3 %** | -4.8 pt |
+| Sommeil | 7.5 h | 6.9 h | |
+| REM | 86.8 min | 79.1 min | |
+| VFC | 101.5 ms | 92.3 ms | |
 
 **Conclusion : pas d'effet net mesurable pour l'instant.** Tu encaisses bien les nuits moyennes.
 
@@ -93,15 +93,15 @@ Bloc en cours depuis le 2026-06-22 (lendemain de Deauville).
 | Natation continue de 1 900 m | ✅ | 3000 m | 3000 m |
 | Trois semaines à 3 natations ou plus | ⬜ | 0 sem. sur 6 | 1 sem. au total |
 
-**Charge** : CTL **51.3** (-0.9 sur 7 j) · ATL 48.1 · TSB +3.2
+**Charge** : CTL **50.1** (-0.8 sur 7 j) · ATL 41.2 · TSB +8.8
 
-Trajectoire : 51 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
+Trajectoire : 50 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
 
 ---
 
 ## 5. Demain
 
-**2026-12-16** — repos ou séance libre très facile.
+**2026-12-17** — repos ou séance libre très facile.
 
 ✅ **Aucun signal négatif.** Séance comme prévu.
 
