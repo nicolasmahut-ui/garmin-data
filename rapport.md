@@ -1,6 +1,6 @@
-# Coach — J--104 avant Gérardmer XL
+# Coach — J--105 avant Gérardmer XL
 
-*vendredi 18 décembre 2026* · course le samedi 5 septembre 2026
+*samedi 19 décembre 2026* · course le samedi 5 septembre 2026
 
 ---
 
@@ -56,25 +56,25 @@ Tours, signal fin et trace : `seances/2026-12-18_tennis_v2_25437047280.md`
 
 | | Valeur | Moyenne 28 j | Cible |
 |---|---|---|---|
-| Durée | 9.5 h | 7.7 h | 8 h |
+| Durée | 9.5 h | 7.8 h | 8 h |
 | Profond | 68 min | 66 min | 16-33 % |
 | REM | 114 min (20 %) | 82 min | 21-31 % |
 | Score | 88 | 83.2 | |
 | VFC | 90 ms | 92 ms | base 80-115 |
 | FC repos | - | - | |
-| Readiness | 61 | 66 | |
+| Readiness | 61 | 67 | |
 | Récupération restante | 23 h | | |
 
 **Ce que ton historique démontre**
 
-Sur 98 séances appariées à la nuit précédente, en séparant au readiness médian de 57 :
+Sur 97 séances appariées à la nuit précédente, en séparant au readiness médian de 57 :
 
 | | Après bonne nuit | Après mauvaise nuit | Écart |
 |---|---|---|---|
-| Découplage moyen | **5.0 %** | **0.2 %** | -4.8 pt |
+| Découplage moyen | **5.0 %** | **0.3 %** | -4.7 pt |
 | Sommeil | 7.5 h | 6.9 h | |
 | REM | 87.4 min | 77.8 min | |
-| VFC | 101.3 ms | 91.9 ms | |
+| VFC | 101.3 ms | 91.7 ms | |
 
 **Conclusion : pas d'effet net mesurable pour l'instant.** Tu encaisses bien les nuits moyennes.
 
@@ -93,15 +93,15 @@ Bloc en cours depuis le 2026-06-22 (lendemain de Deauville).
 | Natation continue de 1 900 m | ✅ | 3000 m | 3000 m |
 | Trois semaines à 3 natations ou plus | ⬜ | 0 sem. sur 6 | 1 sem. au total |
 
-**Charge** : CTL **51.0** (-0.5 sur 7 j) · ATL 47.5 · TSB +3.5
+**Charge** : CTL **49.7** (-1.9 sur 7 j) · ATL 40.7 · TSB +9.0
 
-Trajectoire : 51 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
+Trajectoire : 50 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
 
 ---
 
 ## 5. Demain
 
-**2026-12-19** — repos ou séance libre très facile.
+**2026-12-20** — repos ou séance libre très facile.
 
 ✅ **Aucun signal négatif.** Séance comme prévu.
 
