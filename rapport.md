@@ -58,11 +58,11 @@ Tours, signal fin et trace : `seances/2026-12-18_tennis_v2_25437047280.md`
 |---|---|---|---|
 | Durée | 9.5 h | 7.8 h | 8 h |
 | Profond | 68 min | 66 min | 16-33 % |
-| REM | 114 min (20 %) | 82 min | 21-31 % |
-| Score | 88 | 83.2 | |
-| VFC | 90 ms | 92 ms | base 80-115 |
+| REM | 114 min (20 %) | 81 min | 21-31 % |
+| Score | 88 | 83.0 | |
+| VFC | 90 ms | 91 ms | base 80-115 |
 | FC repos | - | - | |
-| Readiness | 61 | 67 | |
+| Readiness | 61 | 66 | |
 | Récupération restante | 23 h | | |
 
 **Ce que ton historique démontre**
