@@ -61,7 +61,7 @@ Tours, signal fin et trace : `seances/2026-12-22_running_25472370841.md`
 |---|---|---|---|
 | Durée | 8.6 h | 7.8 h | 8 h |
 | Profond | 57 min | 66 min | 16-33 % |
-| REM | 137 min (27 %) | 85 min | 21-31 % |
+| REM | 137 min (27 %) | 84 min | 21-31 % |
 | Score | 85 | 83.9 | |
 | VFC | 97 ms | 92 ms | base 81-115 |
 | FC repos | - | - | |
