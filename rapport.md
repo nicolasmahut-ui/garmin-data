@@ -6,7 +6,7 @@
 
 ## 1. Ta séance
 
-### 2026-12-23 · indoor_cycling · 65 min
+### 2026-12-26 · running · 83 min
 
 *Séance hors plan.*
 
@@ -14,23 +14,25 @@
 
 | | Séance | Réf. 10 dernières |
 |---|---|---|
-| Distance | **34.3 km** | 26.1 km |
-| FC moyenne | **109** | 115 |
-| FC max | **125** | 133 |
-| Puissance norm. | **190 W** | 177 W |
-| Cadence | **79** | 77 |
-| TSS | **98** | 63 |
-| Découplage | **0.8 %** | 2.7 % |
-| Dérive cardiaque | **10.2 bpm** | 8.5 bpm |
-| Meilleur 20 min | **199 W** | 178 W |
-| Allure | **1:54/km** | 1:58/km |
-| Negative split | **oui** (8.9 %) | 7/10 fois |
+| Distance | **13.0 km** | 8.0 km |
+| Dénivelé | **211 m** | 72 m |
+| FC moyenne | **133** | 136 |
+| FC max | **145** | 152 |
+| Puissance norm. | **414 W** | 404 W |
+| Cadence | **148** | 148 |
+| TSS | **64** | 42 |
+| Découplage | **4.2 %** | 7.1 % |
+| Dérive cardiaque | **9.1 bpm** | 9.1 bpm |
+| Meilleur 1 km | 6:07 | 5:46 |
+| Allure | **6:21/km** | 6:07/km |
+| Negative split | **oui** (2.5 %) | 4/10 fois |
+| Météo | 9 °C · 87 % hum. | |
 
-Zones FC : **Z1** 51 % · **Z2** 49 %
+Zones FC : **Z1** 5 % · **Z2** 52 % · **Z3** 43 %
 
-**Lecture** — Découplage 0.8 % — allure parfaitement tenue, c'est exactement le comportement de course. Negative split réussi : c'est ce qui a manqué à Fréjus.
+**Lecture** — Découplage 4.2 % — allure parfaitement tenue, c'est exactement le comportement de course. Negative split réussi : c'est ce qui a manqué à Fréjus.
 
-Tours, signal fin et trace : `seances/2026-12-23_indoor_cycling_25480115749.md`
+Tours, signal fin et trace : `seances/2026-12-26_running_25512779656.md`
 
 ---
 
@@ -42,7 +44,7 @@ Tours, signal fin et trace : `seances/2026-12-23_indoor_cycling_25480115749.md`
 | T1 | **0 h 05** | 0 h 05 | +0 min |  |
 | Vélo 90 km / 1 200 m | **3 h 39** | 4 h 10 | -31 min | modèle sur 15 sorties |
 | T2 | **0 h 04** | 0 h 04 | +0 min |  |
-| Course 21,1 km | **2 h 23** | 2 h 25 | -2 min | 6:45/km projeté |
+| Course 21,1 km | **2 h 24** | 2 h 25 | -1 min | 6:48/km projeté |
 | **TOTAL** | **6 h 53** | 7 h 25 | **-32 min** | |
 
 **Tu es en avance sur la cible.** Elle sera révisée à la hausse.
@@ -53,29 +55,29 @@ Tours, signal fin et trace : `seances/2026-12-23_indoor_cycling_25480115749.md`
 
 ## 3. Ton sommeil et cette séance
 
-**La nuit qui a précédé** (2026-12-23)
+**La nuit qui a précédé** (2026-12-26)
 
 | | Valeur | Moyenne 28 j | Cible |
 |---|---|---|---|
-| Durée | 7.0 h | 7.7 h | 8 h |
-| Profond | 65 min | 65 min | 16-33 % |
-| REM | 59 min (14 %) | 85 min | 21-31 % |
-| Score | 86 | 82.9 | |
-| VFC | 85 ms | 90 ms | base 81-114 |
+| Durée | 8.2 h | 7.7 h | 8 h |
+| Profond | 63 min | 65 min | 16-33 % |
+| REM | 95 min (19 %) | 85 min | 21-31 % |
+| Score | 89 | 82.9 | |
+| VFC | 82 ms | 90 ms | base 80-113 |
 | FC repos | - | - | |
-| Readiness | 75 | 69 | |
-| Récupération restante | 2 h | | |
+| Readiness | 51 | 68 | |
+| Récupération restante | 31 h | | |
 
 **Ce que ton historique démontre**
 
-Sur 100 séances appariées à la nuit précédente, en séparant au readiness médian de 58 :
+Sur 101 séances appariées à la nuit précédente, en séparant au readiness médian de 58 :
 
 | | Après bonne nuit | Après mauvaise nuit | Écart |
 |---|---|---|---|
-| Découplage moyen | **4.1 %** | **1.6 %** | -2.5 pt |
+| Découplage moyen | **4.1 %** | **1.7 %** | -2.4 pt |
 | Sommeil | 7.5 h | 7.0 h | |
-| REM | 87.0 min | 79.0 min | |
-| VFC | 101.3 ms | 91.9 ms | |
+| REM | 87.0 min | 79.3 min | |
+| VFC | 101.3 ms | 91.7 ms | |
 
 **Conclusion : pas d'effet net mesurable pour l'instant.** Tu encaisses bien les nuits moyennes.
 
@@ -94,9 +96,9 @@ Bloc en cours depuis le 2026-06-22 (lendemain de Deauville).
 | Natation continue de 1 900 m | ✅ | 3000 m | 3000 m |
 | Trois semaines à 3 natations ou plus | ⬜ | 0 sem. sur 6 | 1 sem. au total |
 
-**Charge** : CTL **46.8** (-2.9 sur 7 j) · ATL 30.7 · TSB +16.2
+**Charge** : CTL **48.4** (-1.3 sur 7 j) · ATL 39.9 · TSB +8.5
 
-Trajectoire : 47 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es en retard, il faut charger.
+Trajectoire : 48 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
 
 ---
 
@@ -104,7 +106,7 @@ Trajectoire : 47 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es en
 
 **2026-12-27** — repos ou séance libre très facile.
 
-✅ **Aucun signal négatif.** Séance comme prévu.
+**Vigilance** : récupération incomplète. Fais la séance mais dans le bas des zones.
 
 ---
 
