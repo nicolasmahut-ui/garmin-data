@@ -63,8 +63,8 @@ Tours, signal fin et trace : `seances/2026-12-27_indoor_cycling_25525479454.md`
 | Score | 54 | 81.6 | |
 | VFC | 61 ms | 88 ms | base 80-113 |
 | FC repos | - | - | |
-| Readiness | 28 | 67 | |
-| Récupération restante | 17 h | | |
+| Readiness | 34 | 67 | |
+| Récupération restante | 8 h | | |
 
 **Ce que ton historique démontre**
 
