@@ -1,12 +1,12 @@
 # Bilan Garmin — 27/12/2026
 
-300 séances du 2025-07-24 au 2026-12-26
+302 séances du 2025-07-24 au 2026-12-27
 Repères : FCmax 184 · FCrepos 43 · seuil 166 · FTP 200 W · CSS 1:55/100 m
 
 ## Charge
 
-- **CTL 47.2** (forme de fond, -3.3 sur 7 j)
-- ATL 34.2 (fatigue) · TSB +13.0 (fraîcheur)
+- **CTL 48.3** (forme de fond, -2.2 sur 7 j)
+- ATL 40.5 (fatigue) · TSB +7.8 (fraîcheur)
 
 | Semaine | TSS | CTL | TSB |
 |---|---|---|---|
@@ -35,7 +35,7 @@ Repères : FCmax 184 · FCrepos 43 · seuil 166 · FTP 200 W · CSS 1:55/100 m
 | 2026-S49 | 357 | 52.9 | +5.0 |
 | 2026-S50 | 304 | 51.5 | +4.1 |
 | 2026-S51 | 314 | 50.5 | +3.9 |
-| 2026-S52 | 206 | 47.2 | +13.0 |
+| 2026-S52 | 251 | 48.3 | +7.8 |
 
 ## Volumes hebdo
 
@@ -82,7 +82,7 @@ Repères : FCmax 184 · FCrepos 43 · seuil 166 · FTP 200 W · CSS 1:55/100 m
 | 2026-S51 | running | 1 | 1.0 h | 9.4 km |
 | 2026-S51 | tennis_v2 | 2 | 2.5 h | 10.9 km |
 | 2026-S51 | virtual_ride | 1 | 1.2 h | 40.3 km |
-| 2026-S52 | indoor_cycling | 1 | 1.1 h | 34.3 km |
+| 2026-S52 | indoor_cycling | 3 | 2.1 h | 62.2 km |
 | 2026-S52 | running | 2 | 2.2 h | 21.0 km |
 
 ## Récapitulatif mensuel
@@ -106,16 +106,16 @@ Repères : FCmax 184 · FCrepos 43 · seuil 166 · FTP 200 W · CSS 1:55/100 m
 | 2026-09 | 24 | 39.5 h | 15.2 h | 1.3 h | 3.3 h |
 | 2026-10 | 22 | 28.3 h | 6.5 h | 4.7 h | 0.6 h |
 | 2026-11 | 22 | 25.0 h | 6.1 h | 1.2 h | 3.6 h |
-| 2026-12 | 22 | 23.0 h | 7.0 h | 5.8 h | 1.3 h |
+| 2026-12 | 24 | 24.0 h | 8.0 h | 5.8 h | 1.3 h |
 
 ## Répartition FC (40 dernières séances)
 
 | Zone | Plage | Temps | Part |
 |---|---|---|---|
-| Z1 | 113-128 | 13.0 h | 31 % |
-| Z2 | 128-142 | 18.4 h | 44 % |
-| Z3 | 142-156 | 9.7 h | 23 % |
-| Z4 | 156-170 | 0.8 h | 2 % |
+| Z1 | 113-128 | 13.0 h | 33 % |
+| Z2 | 128-142 | 16.6 h | 42 % |
+| Z3 | 142-156 | 9.0 h | 23 % |
+| Z4 | 156-170 | 0.6 h | 2 % |
 | Z5 | 170-184 | 0.0 h | 0 % |
 
 ## Wellness (30 derniers jours)
@@ -231,8 +231,6 @@ Détail nuit par nuit — hypnogramme, FC, VFC 5 min, respiration, SpO2, recharg
 
 | Date | Sport | Durée | Dist | D+ | Allure | FC | Puiss | TSS |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-08 | tennis_v2 | 73 min | 5.1 km | - | 14:14 | 124.0 | - | 45 |
-| 2026-12-10 | running | 50 min | 8.0 km | 115 m | 6:11 | 140.0 | 413 W | 46 |
 | 2026-12-11 | tennis_v2 | 70 min | 5.1 km | - | 13:47 | 122.0 | - | 41 |
 | 2026-12-11 | tennis_v2 | 81 min | 5.6 km | - | 14:25 | 116.0 | - | 40 |
 | 2026-12-12 | running | 57 min | 9.1 km | 66 m | 6:13 | 140.0 | 389 W | 52 |
@@ -246,6 +244,8 @@ Détail nuit par nuit — hypnogramme, FC, VFC 5 min, respiration, SpO2, recharg
 | 2026-12-22 | running | 50 min | 8.0 km | 40 m | 6:15 | 138.0 | 346 W | 44 |
 | 2026-12-23 | indoor_cycling | 65 min | 34.3 km | - | 1:54 | 109.0 | 190 W | 98 |
 | 2026-12-26 | running | 83 min | 13.0 km | 211 m | 6:21 | 133.0 | 414 W | 64 |
+| 2026-12-27 | indoor_cycling | 38 min | 18.1 km | - | 2:07 | 104.0 | 137 W | 30 |
+| 2026-12-27 | indoor_cycling | 21 min | 9.7 km | - | 2:08 | 104.0 | 129 W | 14 |
 
 ## Fichiers de séance disponibles
 
@@ -253,8 +253,6 @@ Un fichier par séance, avec tours, signal fin et métriques dérivées.
 
 | Date | Sport | Découpl. | Neg. split | Fichier |
 |---|---|---|---|---|
-| 2026-11-22 | indoor_cycling | -2.8 % | oui | `seances/2026-11-22_indoor_cycling_25163841842.md` |
-| 2026-11-23 | running | 9.4 % | non | `seances/2026-11-23_running_25169604846.md` |
 | 2026-11-24 | lap_swimming | - | - | `seances/2026-11-24_lap_swimming_25188819993.md` |
 | 2026-11-24 | tennis_v2 | -200.9 % | oui | `seances/2026-11-24_tennis_v2_25188820115.md` |
 | 2026-11-26 | virtual_ride | -88.7 % | oui | `seances/2026-11-26_virtual_ride_25208182159.md` |
@@ -283,6 +281,8 @@ Un fichier par séance, avec tours, signal fin et métriques dérivées.
 | 2026-12-22 | running | 6.9 % | non | `seances/2026-12-22_running_25472370841.md` |
 | 2026-12-23 | indoor_cycling | 0.8 % | oui | `seances/2026-12-23_indoor_cycling_25480115749.md` |
 | 2026-12-26 | running | 4.2 % | oui | `seances/2026-12-26_running_25512779656.md` |
+| 2026-12-27 | indoor_cycling | -10.3 % | oui | `seances/2026-12-27_indoor_cycling_25525316042.md` |
+| 2026-12-27 | indoor_cycling | 5.6 % | non | `seances/2026-12-27_indoor_cycling_25525479454.md` |
 
 ---
 
