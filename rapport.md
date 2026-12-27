@@ -61,11 +61,11 @@ Tours, signal fin et trace : `seances/2026-12-26_running_25512779656.md`
 |---|---|---|---|
 | Durée | 8.2 h | 7.7 h | 8 h |
 | Profond | 63 min | 64 min | 16-33 % |
-| REM | 95 min (19 %) | 85 min | 21-31 % |
-| Score | 89 | 82.7 | |
-| VFC | 82 ms | 89 ms | base 80-113 |
+| REM | 95 min (19 %) | 84 min | 21-31 % |
+| Score | 89 | 81.6 | |
+| VFC | 82 ms | 88 ms | base 80-113 |
 | FC repos | - | - | |
-| Readiness | 51 | 68 | |
+| Readiness | 51 | 67 | |
 | Récupération restante | 31 h | | |
 
 **Ce que ton historique démontre**
