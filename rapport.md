@@ -1,6 +1,6 @@
-# Coach — J--114 avant Gérardmer XL
+# Coach — J--115 avant Gérardmer XL
 
-*lundi 28 décembre 2026* · course le samedi 5 septembre 2026
+*mardi 29 décembre 2026* · course le samedi 5 septembre 2026
 
 ---
 
@@ -63,7 +63,7 @@ Tours, signal fin et trace : `seances/2026-12-28_road_biking_25532153348.md`
 | Profond | 59 min | 64 min | 16-33 % |
 | REM | 59 min (12 %) | 84 min | 21-31 % |
 | Score | 78 | 81.4 | |
-| VFC | 77 ms | 87 ms | base 81-112 |
+| VFC | 77 ms | 86 ms | base 81-112 |
 | FC repos | - | - | |
 | Readiness | 37 | 65 | |
 | Récupération restante | 23 h | | |
@@ -96,15 +96,15 @@ Bloc en cours depuis le 2026-06-22 (lendemain de Deauville).
 | Natation continue de 1 900 m | ✅ | 3000 m | 3000 m |
 | Trois semaines à 3 natations ou plus | ⬜ | 0 sem. sur 6 | 1 sem. au total |
 
-**Charge** : CTL **54.6** (+5.3 sur 7 j) · ATL 79.4 · TSB -24.8
+**Charge** : CTL **53.3** (+4.1 sur 7 j) · ATL 68.0 · TSB -14.8
 
-Trajectoire : 55 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
+Trajectoire : 53 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
 
 ---
 
 ## 5. Demain
 
-**2026-12-29** — repos ou séance libre très facile.
+**2026-12-30** — repos ou séance libre très facile.
 
 ⚠️ **Ajustement** : VFC sous ta base, readiness bas. Réduis l'intensité d'un cran et garde la durée, ou décale la séance dure de 24 h.
 
