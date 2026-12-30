@@ -59,13 +59,13 @@ Tours, signal fin et trace : `seances/2026-12-28_road_biking_25532153348.md`
 
 | | Valeur | Moyenne 28 j | Cible |
 |---|---|---|---|
-| Durée | 7.9 h | 7.7 h | 8 h |
+| Durée | 7.9 h | 7.8 h | 8 h |
 | Profond | 59 min | 64 min | 16-33 % |
-| REM | 59 min (12 %) | 84 min | 21-31 % |
-| Score | 78 | 81.6 | |
+| REM | 59 min (12 %) | 83 min | 21-31 % |
+| Score | 78 | 81.5 | |
 | VFC | 77 ms | 86 ms | base 81-112 |
 | FC repos | - | - | |
-| Readiness | 37 | 65 | |
+| Readiness | 37 | 64 | |
 | Récupération restante | 23 h | | |
 
 **Ce que ton historique démontre**
