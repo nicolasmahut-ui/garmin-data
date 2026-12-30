@@ -1,12 +1,12 @@
-# Bilan Garmin — 29/12/2026
+# Bilan Garmin — 30/12/2026
 
 303 séances du 2025-07-24 au 2026-12-28
 Repères : FCmax 184 · FCrepos 43 · seuil 166 · FTP 200 W · CSS 1:55/100 m
 
 ## Charge
 
-- **CTL 53.3** (forme de fond, +4.1 sur 7 j)
-- ATL 68.0 (fatigue) · TSB -14.8 (fraîcheur)
+- **CTL 52.0** (forme de fond, +1.7 sur 7 j)
+- ATL 58.3 (fatigue) · TSB -6.3 (fraîcheur)
 
 | Semaine | TSS | CTL | TSB |
 |---|---|---|---|
@@ -35,7 +35,7 @@ Repères : FCmax 184 · FCrepos 43 · seuil 166 · FTP 200 W · CSS 1:55/100 m
 | 2026-S50 | 304 | 51.5 | +4.1 |
 | 2026-S51 | 314 | 50.5 | +3.9 |
 | 2026-S52 | 251 | 48.3 | +7.8 |
-| 2026-S53 | 313 | 53.3 | -14.8 |
+| 2026-S53 | 313 | 52.0 | -6.3 |
 
 ## Volumes hebdo
 
@@ -119,7 +119,6 @@ Repères : FCmax 184 · FCrepos 43 · seuil 166 · FTP 200 W · CSS 1:55/100 m
 
 | Date | FC rep | VFC | Sommeil | Score | Readiness | Poids | VO2max |
 |---|---|---|---|---|---|---|---|
-| 2026-11-30 | - | 121 | 7.3 h | 84 | 75 | 90.4 kg | 51.0 |
 | 2026-12-01 | - | 106 | 8.1 h | 82 | 71 | - | - |
 | 2026-12-02 | - | 74 | 7.2 h | 82 | 75 | - | - |
 | 2026-12-03 | - | 105 | 9.0 h | 88 | 88 | 90.5 kg | - |
@@ -149,19 +148,19 @@ Repères : FCmax 184 · FCrepos 43 · seuil 166 · FTP 200 W · CSS 1:55/100 m
 | 2026-12-27 | - | 61 | 7.5 h | 54 | 34 | - | - |
 | 2026-12-28 | - | 77 | 7.9 h | 78 | 37 | 92.4 kg | - |
 | 2026-12-29 | - | 81 | 8.9 h | 87 | 58 | - | - |
+| 2026-12-30 | - | - | - | - | - | - | - |
 
 ### Tendances 7 j vs 28 j
 
-- VFC : 78.4 vs 85.9 (-7.5)
-- Sommeil : 7.6 vs 7.7 (-0.1)
-- Readiness : 55.1 vs 65.0 (-9.8)
+- VFC : 77.3 vs 86.4 (-9.0)
+- Sommeil : 7.8 vs 7.7 (+0.0)
+- Readiness : 51.8 vs 64.6 (-12.8)
 - Poids : 92.4 kg (+4.4 kg depuis le 2025-07-24)
 
 ## Récupération (14 derniers jours)
 
 | Date | Readiness | Temps récup. | Facteur VFC | Facteur sommeil | ACWR |
 |---|---|---|---|---|---|
-| 2026-12-16 | 55 | 31 h | 100 % | 80 | - |
 | 2026-12-17 | 50 | 20 h | 100 % | 68 | - |
 | 2026-12-18 | 61 | 23 h | 100 % | 88 | - |
 | 2026-12-19 | 58 | 10 h | 100 % | 77 | - |
@@ -180,7 +179,6 @@ Repères : FCmax 184 · FCrepos 43 · seuil 166 · FTP 200 W · CSS 1:55/100 m
 
 | Date | Total | Profond | Léger | REM | Éveillé | Score | VFC nuit |
 |---|---|---|---|---|---|---|---|
-| 2026-11-30 | 7.3 h | 72 min | 303 min | 64 min | 37 min | 84 | 121 |
 | 2026-12-01 | 8.1 h | 54 min | 349 min | 81 min | 25 min | 82 | 106 |
 | 2026-12-02 | 7.2 h | 47 min | 269 min | 116 min | 22 min | 82 | 74 |
 | 2026-12-03 | 9.0 h | 52 min | 381 min | 107 min | - | 88 | 105 |
@@ -218,11 +216,11 @@ Détail nuit par nuit — hypnogramme, FC, VFC 5 min, respiration, SpO2, recharg
 - hill_score : 37
 - hill_force : 7
 - hill_endurance : 30
-- endurance_score : 6058
-- predi_5k_s : 1484
-- predi_10k_s : 3161
-- predi_semi_s : 7242
-- predi_marathon_s : 16280
+- endurance_score : 6064
+- predi_5k_s : 1485
+- predi_10k_s : 3164
+- predi_semi_s : 7250
+- predi_marathon_s : 16299
 
 ## 15 dernières séances
 
