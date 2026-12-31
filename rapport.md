@@ -1,6 +1,6 @@
-# Coach — J--116 avant Gérardmer XL
+# Coach — J--117 avant Gérardmer XL
 
-*mercredi 30 décembre 2026* · course le samedi 5 septembre 2026
+*jeudi 31 décembre 2026* · course le samedi 5 septembre 2026
 
 ---
 
@@ -59,25 +59,25 @@ Tours, signal fin et trace : `seances/2026-12-28_road_biking_25532153348.md`
 
 | | Valeur | Moyenne 28 j | Cible |
 |---|---|---|---|
-| Durée | 7.9 h | 7.8 h | 8 h |
+| Durée | 7.9 h | 7.7 h | 8 h |
 | Profond | 59 min | 64 min | 16-33 % |
-| REM | 59 min (12 %) | 83 min | 21-31 % |
-| Score | 78 | 81.5 | |
-| VFC | 77 ms | 86 ms | base 81-112 |
+| REM | 59 min (12 %) | 82 min | 21-31 % |
+| Score | 78 | 81.3 | |
+| VFC | 77 ms | 85 ms | base 81-112 |
 | FC repos | - | - | |
 | Readiness | 37 | 64 | |
 | Récupération restante | 23 h | | |
 
 **Ce que ton historique démontre**
 
-Sur 101 séances appariées à la nuit précédente, en séparant au readiness médian de 57 :
+Sur 100 séances appariées à la nuit précédente, en séparant au readiness médian de 57 :
 
 | | Après bonne nuit | Après mauvaise nuit | Écart |
 |---|---|---|---|
-| Découplage moyen | **4.1 %** | **0.4 %** | -3.7 pt |
+| Découplage moyen | **3.1 %** | **0.4 %** | -2.7 pt |
 | Sommeil | 7.6 h | 7.0 h | |
 | REM | 87.3 min | 78.0 min | |
-| VFC | 100.6 ms | 89.9 ms | |
+| VFC | 100.5 ms | 89.9 ms | |
 
 **Conclusion : pas d'effet net mesurable pour l'instant.** Tu encaisses bien les nuits moyennes.
 
@@ -96,15 +96,15 @@ Bloc en cours depuis le 2026-06-22 (lendemain de Deauville).
 | Natation continue de 1 900 m | ✅ | 3000 m | 3000 m |
 | Trois semaines à 3 natations ou plus | ⬜ | 0 sem. sur 6 | 1 sem. au total |
 
-**Charge** : CTL **52.0** (+1.7 sur 7 j) · ATL 58.3 · TSB -6.3
+**Charge** : CTL **50.8** (+1.7 sur 7 j) · ATL 50.0 · TSB +0.8
 
-Trajectoire : 52 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
+Trajectoire : 51 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
 
 ---
 
 ## 5. Demain
 
-**2026-12-31** — repos ou séance libre très facile.
+**2027-01-01** — repos ou séance libre très facile.
 
 ⚠️ **Ajustement** : VFC sous ta base, readiness bas. Réduis l'intensité d'un cran et garde la durée, ou décale la séance dure de 24 h.
 
