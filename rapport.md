@@ -1,6 +1,6 @@
-# Coach — J--117 avant Gérardmer XL
+# Coach — J--118 avant Gérardmer XL
 
-*jeudi 31 décembre 2026* · course le samedi 5 septembre 2026
+*vendredi 1 janvier 2027* · course le samedi 5 septembre 2026
 
 ---
 
@@ -54,24 +54,24 @@ Tours, signal fin et trace : `seances/2026-12-31_cycling_25565846221.md`
 | | Valeur | Moyenne 28 j | Cible |
 |---|---|---|---|
 | Durée | 7.8 h | 7.7 h | 8 h |
-| Profond | 55 min | 64 min | 16-33 % |
+| Profond | 55 min | 63 min | 16-33 % |
 | REM | 52 min (11 %) | 81 min | 21-31 % |
-| Score | 82 | 81.3 | |
+| Score | 82 | 81.0 | |
 | VFC | 74 ms | 84 ms | base 80-112 |
 | FC repos | - | - | |
-| Readiness | 45 | 63 | |
-| Récupération restante | 20 h | | |
+| Readiness | 50 | 62 | |
+| Récupération restante | 14 h | | |
 
 **Ce que ton historique démontre**
 
-Sur 100 séances appariées à la nuit précédente, en séparant au readiness médian de 57 :
+Sur 99 séances appariées à la nuit précédente, en séparant au readiness médian de 57 :
 
 | | Après bonne nuit | Après mauvaise nuit | Écart |
 |---|---|---|---|
-| Découplage moyen | **3.1 %** | **0.4 %** | -2.7 pt |
+| Découplage moyen | **3.1 %** | **0.2 %** | -2.9 pt |
 | Sommeil | 7.6 h | 7.0 h | |
 | REM | 87.3 min | 78.0 min | |
-| VFC | 100.5 ms | 89.9 ms | |
+| VFC | 100.5 ms | 89.2 ms | |
 
 **Conclusion : pas d'effet net mesurable pour l'instant.** Tu encaisses bien les nuits moyennes.
 
@@ -90,15 +90,15 @@ Bloc en cours depuis le 2026-06-22 (lendemain de Deauville).
 | Natation continue de 1 900 m | ✅ | 3000 m | 3000 m |
 | Trois semaines à 3 natations ou plus | ⬜ | 0 sem. sur 6 | 1 sem. au total |
 
-**Charge** : CTL **53.3** (+4.2 sur 7 j) · ATL 65.2 · TSB -11.9
+**Charge** : CTL **52.0** (+4.0 sur 7 j) · ATL 55.9 · TSB -3.9
 
-Trajectoire : 53 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
+Trajectoire : 52 aujourd'hui, cible **32** au 30 août, puis affûtage. Tu es dans les temps.
 
 ---
 
 ## 5. Demain
 
-**2027-01-01** — repos ou séance libre très facile.
+**2027-01-02** — repos ou séance libre très facile.
 
 **Vigilance** : VFC sous ta base. Fais la séance mais dans le bas des zones.
 
