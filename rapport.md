@@ -53,13 +53,13 @@ Tours, signal fin et trace : `seances/2026-12-31_cycling_25565846221.md`
 
 | | Valeur | Moyenne 28 j | Cible |
 |---|---|---|---|
-| Durée | 7.8 h | 7.6 h | 8 h |
+| Durée | 7.8 h | 7.7 h | 8 h |
 | Profond | 55 min | 62 min | 16-33 % |
 | REM | 52 min (11 %) | 77 min | 21-31 % |
-| Score | 82 | 79.7 | |
+| Score | 82 | 79.9 | |
 | VFC | 74 ms | 83 ms | base 80-112 |
 | FC repos | - | - | |
-| Readiness | 50 | 58 | |
+| Readiness | 50 | 59 | |
 | Récupération restante | 14 h | | |
 
 **Ce que ton historique démontre**
